@@ -1,0 +1,1267 @@
+Transaction_ID,Date,Branch,Region,Sales_Rep,Customer_Type,Product_Name,Category,Quantity,Unit_Price,Discount_Pct,Total_Amount,Quarter,Payment_Method
+TXN-104203,02/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,5,532,Q12026,Cash
+TXN-104205,02/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Card
+TXN-104207,02/01/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q12026,Card
+TXN-104210,02/01/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,10,445.5,Q12026,Mobile Money
+TXN-104213,03/01/2026,Cape Coast,Central Region,Mariam Agyeman,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Cash
+TXN-104215,03/01/2026,Cape Coast,Central Region,Mariam Agyeman,New,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Mobile Money
+TXN-104218,03/01/2026,Tamale Central,Northern Region,Rita Kpodo,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Card
+TXN-104220,03/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Unknown,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q12026,Card
+TXN-104223,03/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Mosquito Net Double,Home  Essentials,4,120,0,480,Q12026,Bank Transfer
+TXN-104225,03/01/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Mobile Money
+TXN-104227,03/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Mosquito Net Double,Home  Essentials,4,120,0,480,Q12026,Mobile Money
+TXN-104230,03/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Mobile Money
+TXN-104233,03/01/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Rice Cooker 1.8L,Kitchen Appliances,2,495,0,990,Q12026,Mobile Money
+TXN-104235,03/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Card
+TXN-104238,03/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Extension Board 6-way,Home  Essentials,1,135,5,128.25,Q12026,Bank Transfer
+TXN-104239,04/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Mobile Money
+TXN-104242,04/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,10,76.5,Q12026,Cash
+TXN-104243,05/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,DVD Player,Home Electronics,1,410,0,410,Q12026,Cash
+TXN-104246,05/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Android Smartphone A15,Phone & Accessories,2,1850,0,3700,Q12026,Cash
+TXN-104247,05/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Solar Power Bank 20000mAH,Phone & Accessories,1,245,5,232.75,Q12026,
+TXN-104248,06/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Phone Charger Fast 25W,Phone & Accessories,3,85,0,255,Q12026,Mobile Money
+TXN-104251,06/01/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q12026,Cash
+TXN-104252,06/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Cash
+TXN-104253,06/01/2026,Tamale Central,Northern Region,Rita Kpodo,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Mobile Money
+TXN-104255,07/01/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,Cash
+TXN-104257,07/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Unknown,Electric Kettle,Kitchen Appliances,2,210,0,420,Q12026,
+TXN-104259,07/01/2026,Tamale Central,Northern Region,Rita Kpodo,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q12026,Mobile Money
+TXN-104261,07/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Mobile Money
+TXN-104263,07/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Cash
+TXN-104264,08/01/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Gas Cooker 2-burner,Kitchen Appliances,2,890,0,1780,Q12026,Cash
+TXN-104266,08/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,1,680,10,612,Q12026,Card
+TXN-104268,08/01/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Solar Power Bank 20000mAh,Phone & Accessories,3,245,0,735,Q12026,Cash
+TXN-104269,08/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Unknown,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Mobile Money
+TXN-104272,08/01/2026,Accra Mall,Accra,Patience Bonsu,New,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q12026,Bank Transfer
+TXN-104274,08/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Cash
+TXN-104277,08/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Steam Iron,Personal Care,1,230,0,230,Q12026,
+TXN-104279,09/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Cash
+TXN-104282,09/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Mosquito Net Double,Home  Essentials,2,120,0,216,Q12026,Cash
+TXN-104283,09/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,,Hair Clipper Set,Personal Care,3,260,0,780,Q12026,Mobile Money
+TXN-104286,09/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable LED Lantern,Home Electronics,2,150,5,285,Q12026,Mobile Money
+TXN-104289,10/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q12026,Mobile Money
+TXN-104290,10/01/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Steam Iron,Personal Care,1,230,0,230,Q12026,Bank Transfer
+TXN-104293,10/01/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Steam Iron,Personal Care,2,230,5,437,Q12026,Mobile Money
+TXN-104294,10/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Microwave Oven 20L,Kitchen Appliances,1,1350,10,1215,Q12026,Cash
+TXN-104297,10/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104300,10/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104303,10/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Electric Blender 1.5l,Home Electronics,2,560,0,1120,Q12026,Cash
+TXN-104306,10/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Extension Board 6-way,Home  Essentials,2,135,5,256.5,Q12026,Mobile Money
+TXN-104309,10/01/2026,Accra Mall,Greater Accra,Zainab Ankrah,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104310,12/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Card
+TXN-104312,12/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q12026,Mobile Money
+TXN-104315,12/01/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q12026,Cash
+TXN-104316,12/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q12026,Cash
+TXN-104318,13/01/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,5,161.5,Q12026,
+TXN-104320,13/01/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Feature Phone Basic,Phone & Accessories,1,190,5,180.5,Q12026,Mobile Money
+TXN-104321,13/01/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Electric Blender 1.5l,Home Electronics,1,560,0,560,Q12026,Card
+TXN-104322,13/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Cash
+TXN-104324,13/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q12026,Cash
+TXN-104327,14/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rechargeable LED Lantern,Home Electronics,2,150,5,285,Q12026,Cash
+TXN-104330,14/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,
+TXN-104332,14/01/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q12026,Cash
+TXN-104333,14/01/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Unknown,Gas Cooker 2-burner,Kitchen Appliances,2,890,0,1780,Q12026,Cash
+TXN-104334,14/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,304,Q12026,Mobile Money
+TXN-104337,14/01/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q12026,Cash
+TXN-104338,14/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Card
+TXN-104340,14/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,Card
+TXN-104342,15/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Home  Essentials,1,245,0,232.75,Q12026,Mobile Money
+TXN-104344,15/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Mosquito Net Double,Home Electronics,1,120,0,120,Q12026,Cash
+TXN-104347,15/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable LED Lantern,Kitchen Appliances,3,150,10,405,Q12026,Bank Transfer
+TXN-104348,15/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rice Cooker 1.8L,Home  Essentials,1,495,0,495,Q12026,Bank Transfer
+TXN-104351,16/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Surge Protector,Home Electronics,3,175,0,525,Q12026,Mobile Money
+TXN-104353,17/01/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,DVD Player,Home Electronics,1,410,0,410,Q12026,Cash
+TXN-104356,17/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Mosquito Net Double,Home  Essentials,2,120,0,240,Q12026,Cash
+TXN-104359,17/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Water Dispenser,Kitchen Appliances,1,1450,5,1377.5,Q12026,Card
+TXN-104362,17/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q12026,Mobile Money
+TXN-104365,17/01/2026,Tamale Central,Northern Region,Rita Kpodo,New,Electric Kettle,Kitchen Appliances,2,210,0,420,Q12026,Bank Transfer
+TXN-104368,17/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Phone Charger Fast 25W,Phone & Accessories,3,85,0,255,Q12026,Mobile Money
+TXN-104371,17/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q12026,Mobile Money
+TXN-104372,17/01/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q12026,Cash
+TXN-104375,17/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable LED Lantern,Home Electronics,1,150,10,142.5,Q12026,Mobile Money
+TXN-104378,17/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,feature phone basic,Phone & Accessories,2,190,0,380,Q12026,Card
+TXN-104381,17/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Hair Clipper Set,Personal Care,1,260,0,260,Q12026,Mobile Money
+TXN-104384,17/01/2026,Cape Coast,Central Region,Issah Nkrumah,New,DVD Player,Home Electronics,2,410,0,820,Q12026,Card
+TXN-104387,18/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Steam Iron,Personal Care,1,230,,230,Q12026,Card
+TXN-104389,18/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q12026,Cash
+TXN-104392,18/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,Unknown,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q12026,Mobile Money
+TXN-104394,19/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q12026,Cash
+TXN-104397,19/01/2026,Cape Coast,Central Region,Mariam Agyeman,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Cash
+TXN-104398,19/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104400,19/01/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Mobile Money
+TXN-104403,19/01/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q12026,Cash
+TXN-104406,20/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,
+TXN-104407,20/01/2026,Kumasi Adum,,Godfred Dzeble,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Cash
+TXN-104410,20/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q12026,Mobile Money
+TXN-104412,20/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Card
+TXN-104413,21/01/2026,Cape Coast,Central Region,Mariam Agyeman,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Mobile Money
+TXN-104416,22/01/2026,Cape Coast,Central Region,Issah Nkrumah,New,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q12026,Cash
+TXN-104419,22/01/2026,Cape Coast,,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,5,245,0,1225,Q12026,Card
+TXN-104420,22/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Surge Protector,Home  Essentials,5,175,0,875,Q12026,Mobile Money
+TXN-104421,23/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,10,220.5,Q12026,Cash
+TXN-104424,23/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Mobile Money
+TXN-104425,23/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Cash
+TXN-104426,23/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q12026,Mobile Money
+TXN-104427,23/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Hair Clipper Set,Personal Care,4,260,0,988,Q12026,Mobile Money
+TXN-104429,24/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Steam Iron,Personal Care,1,230,0,230,Q12026,Cash
+TXN-104432,24/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,DVD Player,Home Electronics,1,410,0,410,Q12026,Mobile Money
+TXN-104435,24/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Cash
+TXN-104438,24/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Surge Protector,Home  Essentials,2,175,0,350,Q12026,Mobile Money
+TXN-104439,24/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Cash
+TXN-104441,24/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Cash
+TXN-104442,24/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,DVD Player,Home Electronics,1,410,0,410,Q12026,Mobile Money
+TXN-104445,24/01/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,DVD Player,Home Electronics,1,410,0,410,Q12026,
+TXN-104448,24/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Steam Iron,Personal Care,1,230,0,230,Q12026,Cash
+TXN-104449,24/01/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Cash
+TXN-104452,24/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q12026,Mobile Money
+TXN-104455,24/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Card
+TXN-104458,25/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Kettle,Kitchen Appliances,5,210,0,1050,Q12026,Cash
+TXN-104459,25/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Steam Iron,Personal Care,1,230,5,218.5,Q12026,Card
+TXN-104462,25/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rice Cooker 1.8L,Kitchen Appliances,2,495,5,940.5,Q12026,
+TXN-104463,26/01/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,32-inch Smart TV,Home Electronics,1,2650,10,2385,Q12026,Cash
+TXN-104465,26/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Mobile Money
+TXN-104466,26/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,1,150,10,135,Q12026,Mobile Money
+TXN-104467,27/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Bluetooth Speaker Mini,Home Electronics,3,320,0,960,Q12026,Mobile Money
+TXN-104469,27/01/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Extension Board 6-way,Home  Essentials,2,135,0,270,Q12026,Card
+TXN-104470,28/01/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Feature Phone Basic,Phone & Accessories,3,190,0,570,Q12026,Mobile Money
+TXN-104473,28/01/2026,Cape Coast,Central Region,Mariam Agyeman,New,DVD Player,Phone & Accessories,2,410,5,779,Q12026,Mobile Money
+TXN-104475,28/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Solar Power Bank 20000mAh,Home Electronics,3,245,0,735,Q12026,Mobile Money
+TXN-104477,28/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable Standing Fan,Phone & Accessories,1,680,0,680,Q12026,Mobile Money
+TXN-104479,28/01/2026,Cape Coast,Central Region,Mariam Agyeman,New,Android Smartphone A15,Home Electronics,1,1850,5,1757.5,Q12026,Cash
+TXN-104482,29/01/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Bluetooth Speaker Mini,Home  Essentials,1,320,0,320,Q12026,Card
+TXN-104483,29/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Phone Charger Fast 25W,Phone & Accessories,2,120,0,240,Q12026,Cash
+TXN-104485,29/01/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rice Cooker 1.8L,Kitchen Appliances,1,85,5,80.75,Q12026,Cash
+TXN-104487,29/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAH,Kitchen Appliances,1,495,0,495,Q12026,Cash
+TXN-104490,29/01/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,DVD Player,Phone & Accessories,1,245,0,245,Q12026,Mobile Money
+TXN-104492,29/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Phone Charger Fast 25W,Home Electronics,1,410,0,410,Q12026,Mobile Money
+TXN-104495,30/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,1,85,0,85,Q12026,Card
+TXN-104498,30/01/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Unknown,Phone & Accessories,1,245,0,245,Q12026,Cash
+TXN-104501,30/01/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Mobile Money
+TXN-104504,30/01/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,10,612,Q12026,Cash
+TXN-104506,31/01/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q12026,Bank Transfer
+TXN-104509,31/01/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Mobile Money
+TXN-104511,31/01/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Mosquito Net Double,Home  Essentials,2,120,5,228,Q12026,Card
+TXN-104514,31/01/2026,Cape Coast,Central Region,Issah Nkrumah,New,DVD Player,Home Electronics,1,410,0,410,Q12026,Cash
+TXN-104517,01/02/2026,Tamale Central,Central Region,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Mobile Money
+TXN-104520,01/02/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Steam Iron,Personal Care,1,230,0,230,Q12026,Mobile Money
+TXN-104521,01/02/2026,Accra Mall,Northern Region,Eunice Alhassan,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q12026,Mobile Money
+TXN-104524,02/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,32-inch Smart TV,Home Electronics,2,2650,0,5300,Q12026,Mobile Money
+TXN-104527,02/02/2026,Tamale Central,Greater Accra Region,Zainab Ankrah,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Mobile Money
+TXN-104530,02/02/2026,Tamale Central,Northern Region,Rita Kpodo,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Mobile Money
+TXN-104532,02/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q12026,Cash
+TXN-104533,02/02/2026,Cape Coast,Central Region,,New,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q12026,Mobile Money
+TXN-104535,02/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Card
+TXN-104538,02/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Mobile Money
+TXN-104539,03/02/2026,Cape Coast,Central Region,Mariam Agyeman,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,161.5,Q12026,Mobile Money
+TXN-104541,03/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Card
+TXN-104543,03/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Card
+TXN-104544,03/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Mobile Money
+TXN-104547,04/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Extension Board 6-way,Home  Essentials,1,135,5,128.25,Q12026,Card
+TXN-104550,04/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Steam Iron,Personal Care,4,230,0,920,Q12026,Card
+TXN-104551,04/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,4,150,5,570,Q12026,Mobile Money
+TXN-104552,04/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,10,801,Q12026,Bank Transfer
+TXN-104553,04/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,3,150,10,405,Q12026,Mobile Money
+TXN-104555,05/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Unknown,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104558,05/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Mobile Money
+TXN-104560,05/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Electric Kettle,Kitchen Appliances,2,210,0,399,Q12026,Cash
+TXN-104562,05/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1757.5,Q12026,Mobile Money
+TXN-104565,05/02/2026,Cape Coast,Central Region,Issah Nkrumah,New,Surge Protector,Home  Essentials,2,175,5,332.5,Q12026,Mobile Money
+TXN-104567,06/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Extension Board 6-way,Home  Essentials,2,135,0,270,Q12026,Mobile Money
+TXN-104568,06/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Card
+TXN-104569,06/02/2026,Cape Coast,Central Region,Mariam Agyeman,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Cash
+TXN-104572,06/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104575,07/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Steam Iron,Personal Care,1,230,0,207,Q12026,Cash
+TXN-104578,07/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,232.75,Q12026,Cash
+TXN-104579,07/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q12026,Mobile Money
+TXN-104581,07/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Steam Iron,Personal Care,1,230,0,230,Q12026,Mobile Money
+TXN-104582,07/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q12026,Mobile Money
+TXN-104583,07/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Mobile Money
+TXN-104584,09/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Feature Phone Basic,Phone & Accessories,3,190,0,570,Q12026,Mobile Money
+TXN-104586,09/02/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,32-inch Smart TV,Home Electronics,2,2650,5,5035,Q12026,Mobile Money
+TXN-104587,09/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Steam Iron,Personal Care,1,230,5,218.5,Q12026,Cash
+TXN-104589,09/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q12026,Card
+TXN-104592,10/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Card
+TXN-104593,10/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Cash
+TXN-104594,10/02/2026,Tamale Central,Northern Region,Rita Kpodo,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Card
+TXN-104596,10/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,Bank Transfer
+TXN-104599,10/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Card
+TXN-104601,11/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Bank Transfer
+TXN-104604,11/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,Mobile Money
+TXN-104605,11/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Steam Iron,Personal Care,5,230,5,1092.5,Q12026,Card
+TXN-104606,11/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Mobile Money
+TXN-104609,12/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Feature Phone Basic,Phone & Accessories,5,190,5,902.5,Q12026,
+TXN-104612,12/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Water Dispenser,Kitchen Appliances,2,1450,0,2900,Q12026,Mobile Money
+TXN-104613,12/02/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Mobile Money
+TXN-104616,12/02/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Rice Cooker 1.8L,Home Electronics,1,495,10,445.5,Q12026,Card
+TXN-104617,12/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Kitchen Appliances,1,680,0,680,Q12026,Cash
+TXN-104619,13/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Gas Cooker 2-burner,Home Electronics,1,890,10,801,Q12026,Mobile Money
+TXN-104621,13/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,2,680,0,1360,Q12026,Mobile Money
+TXN-104622,13/02/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Rechargeable LED Lantern,Home Electronics,3,150,5,427.5,Q12026,Card
+TXN-104624,13/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,608,Q12026,Cash
+TXN-104625,13/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Surge Protector,Home  Essentials,4,175,5,665,Q12026,Card
+TXN-104628,13/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Card
+TXN-104630,13/02/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q12026,Mobile Money
+TXN-104631,14/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Card
+TXN-104632,14/02/2026,Cape Coast,Central Region,Mariam Agyeman,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Card
+TXN-104633,15/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Water Dispenser,Kitchen Appliances,1,1450,5,1377.5,Q12026,Mobile Money
+TXN-104634,16/02/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q12026,Card
+TXN-104635,16/02/2026,Tamale Central,Northern Region,Rita Kpodo,New,Electric Kettle,Kitchen Appliances,3,210,0,630,Q12026,Card
+TXN-104637,16/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Mobile Money
+TXN-104638,16/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Card
+TXN-104641,16/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,5,465.5,Q12026,Cash
+TXN-104644,17/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,DVD Player,Home Electronics,1,410,10,369,Q12026,Cash
+TXN-104647,17/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Unknown,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Mobile Money
+TXN-104648,17/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Card
+TXN-104650,17/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Mosquito Net Double,Home  Essentials,1,120,5,114,Q12026,Cash
+TXN-104652,17/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q12026,Mobile Money
+TXN-104653,17/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q12026,Cash
+TXN-104655,17/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,10,220.5,Q12026,Mobile Money
+TXN-104656,17/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Mobile Money
+TXN-104657,17/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Mobile Money
+TXN-104658,18/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Steam Iron,Personal Care,2,230,0,460,Q12026,Cash
+TXN-104659,19/02/2026,Cape Coast,Central Region,Mariam Agyeman,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Mobile Money
+TXN-104660,19/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Cash
+TXN-104662,19/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Steam Iron,Personal Care,1,230,0,230,Q12026,Card
+TXN-104665,19/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q12026,Mobile Money
+TXN-104666,19/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q12026,Cash
+TXN-104667,19/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Cash
+TXN-104669,20/02/2026,Accra Mall,Greater Accra Region,,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Card
+TXN-104672,21/02/2026,Cape Coast,Central Region,Issah Nkrumah,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104675,21/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Extension Board 6-way,Home  Essentials,4,135,0,540,Q12026,Cash
+TXN-104676,21/02/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q12026,Mobile Money
+TXN-104678,21/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Mobile Money
+TXN-104680,22/02/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,DVD Player,Home Electronics,1,410,0,389.5,Q12026,Card
+TXN-104681,22/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,4,245,0,980,Q12026,Card
+TXN-104683,22/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Mobile Money
+TXN-104684,23/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Extension Board 6-way,Home  Essentials,5,135,0,675,Q12026,Mobile Money
+TXN-104685,23/02/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Card
+TXN-104687,23/02/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,10,445.5,Q12026,Mobile Money
+TXN-104690,23/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Solar Power Bank 20000mAh,Phone & Accessories,4,245,5,931,Q12026,Mobile Money
+TXN-104693,23/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Cash
+TXN-104696,23/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Hair Clipper Set,Personal Care,1,260,0,260,Q12026,Cash
+TXN-104699,23/02/2026,Cape Coast,Central Region,,Returning,Mosquito Net Double,Home  Essentials,3,120,0,360,Q12026,Cash
+TXN-104702,23/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104704,23/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Blender 1.5l,Kitchen Appliances,1,560,10,504,Q12026,Mobile Money
+TXN-104706,24/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,3,85,0,255,Q12026,Cash
+TXN-104708,24/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q12026,Mobile Money
+TXN-104710,25/02/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,10,76.5,Q12026,Cash
+TXN-104712,25/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Cash
+TXN-104713,25/02/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q12026,Cash
+TXN-104715,26/02/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Mobile Money
+TXN-104718,26/02/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,Mobile Money
+TXN-104719,26/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Steam Iron,Personal Care,1,230,0,230,Q12026,Cash
+TXN-104721,26/02/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Solar Power Bank 20000mAH,Phone & Accessories,1,245,0,245,Q12026,Mobile Money
+TXN-104724,27/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Steam Iron,Personal Care,3,230,10,621,Q12026,Mobile Money
+TXN-104727,27/02/2026,Takoradi Market Circle,Ashanti Region,Alhassan Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q12026,Mobile Money
+TXN-104728,28/02/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,Card
+TXN-104729,28/02/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Blender 1.5l,Kitchen Appliances,2,560,5,1064,Q12026,Card
+TXN-104731,28/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q12026,Cash
+TXN-104732,28/02/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Phone Charger Fast 25W,Phone & Accessories,5,85,5,403.75,Q12026,Cash
+TXN-104733,28/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Cash
+TXN-104736,28/02/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,5,845.5,Q12026,Cash
+TXN-104737,28/02/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q12026,Card
+TXN-104738,01/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q12026,Mobile Money
+TXN-104739,01/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104741,02/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q12026,Mobile Money
+TXN-104744,02/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,2,495,5,940.5,Q12026,Mobile Money
+TXN-104746,02/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q12026,Mobile Money
+TXN-104749,02/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Unknown,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q12026,Cash
+TXN-104751,02/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q12026,
+TXN-104753,02/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q12026,Card
+TXN-104754,02/03/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Card
+TXN-104756,02/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Steam Iron,Personal Care,3,230,0,690,Q12026,Mobile Money
+TXN-104758,03/03/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Cash
+TXN-104759,03/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Extension Board 6-way,Home  Essentials,2,135,5,256.5,Q12026,Bank Transfer
+TXN-104761,03/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Steam Iron,Personal Care,2,230,0,460,Q12026,Card
+TXN-104762,03/03/2026,Cape Coast,Central Region,Mariam Agyeman,New,Rechargeable LED Lantern,Home Electronics,1,150,10,135,Q12026,Mobile Money
+TXN-104765,03/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Extension Board 6-way,Home  Essentials,2,135,0,256.5,Q12026,Card
+TXN-104768,03/03/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Card
+TXN-104770,03/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q12026,Mobile Money
+TXN-104771,03/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,5,245,0,1225,Q12026,Card
+TXN-104773,03/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,3,245,0,735,Q12026,Mobile Money
+TXN-104774,03/03/2026,Cape Coast,Central Region,Issah Nkrumah,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104777,03/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Unknown,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Cash
+TXN-104780,04/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Unknown,Phone Charger Fast 25W,Phone & Accessories,5,85,0,403.75,Q12026,Mobile Money
+TXN-104782,04/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Mobile Money
+TXN-104785,04/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Card
+TXN-104786,04/03/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Cash
+TXN-104788,04/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104790,05/03/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Cash
+TXN-104793,05/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Mobile Money
+TXN-104795,05/03/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Feature Phone Basic,Phone & Accessories,2,190,0,380,Q12026,Mobile Money
+TXN-104798,06/03/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Bank Transfer
+TXN-104800,07/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,DVD Player,Home Electronics,1,410,5,389.5,Q12026,Bank Transfer
+TXN-104801,07/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Mobile Money
+TXN-104803,07/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104806,07/03/2026,Cape Coast,Central Region,Mariam Agyeman,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Card
+TXN-104807,07/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Surge Protector,Home  Essentials,1,175,5,166.25,Q12026,Cash
+TXN-104808,07/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Cash
+TXN-104810,08/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Cash
+TXN-104812,08/03/2026,Cape Coast,Central Region,Mariam Agyeman,Unknown,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Mobile Money
+TXN-104815,08/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,DVD Player,Home Electronics,1,410,0,410,Q12026,Cash
+TXN-104818,08/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104820,08/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104822,09/03/2026,Kumasi Adum,Ashanti Region,,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Cash
+TXN-104824,09/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Cash
+TXN-104825,09/03/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Card
+TXN-104828,10/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q12026,Mobile Money
+TXN-104830,10/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Cash
+TXN-104832,10/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q12026,Mobile Money
+TXN-104834,10/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Hair Clipper Set,Personal Care,1,260,0,260,Q12026,
+TXN-104835,10/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Hair Clipper Set,Personal Care,1,260,0,260,Q12026,Card
+TXN-104837,10/03/2026,Cape Coast,Central Region,Mariam Agyeman,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Mobile Money
+TXN-104839,11/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,32-inch Smart TV,Home Electronics,2,2650,0,5300,Q12026,Mobile Money
+TXN-104840,11/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Card
+TXN-104843,11/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rechargeable LED Lantern,Home Electronics,4,150,0,600,Q12026,
+TXN-104844,12/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q12026,Cash
+TXN-104847,12/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Bank Transfer
+TXN-104849,13/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Phone Charger Fast 25W,Phone & Accessories,3,85,10,229.5,Q12026,Mobile Money
+TXN-104850,13/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q12026,Mobile Money
+TXN-104852,13/03/2026,Cape Coast,Central Region,Mariam Agyeman,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,
+TXN-104855,13/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable LED Lantern,Home Electronics,4,150,0,600,Q12026,Cash
+TXN-104856,13/03/2026,Cape Coast,Central Region,Mariam Agyeman,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Mobile Money
+TXN-104859,14/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,DVD Player,Home Electronics,1,410,5,389.5,Q12026,Cash
+TXN-104861,14/03/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Mobile Money
+TXN-104863,14/03/2026,Cape Coast,Central Region,Issah Nkrumah,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,10,801,Q12026,Cash
+TXN-104864,14/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Mobile Money
+TXN-104867,14/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Extension Board 6-way,Home  Essentials,2,135,0,270,Q12026,Bank Transfer
+TXN-104868,14/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Surge Protector,Home  Essentials,1,175,0,175,Q12026,Card
+TXN-104870,14/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Cash
+TXN-104872,14/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q12026,Cash
+TXN-104873,15/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q12026,Mobile Money
+TXN-104875,15/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Cash
+TXN-104878,16/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Card
+TXN-104879,16/03/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q12026,Cash
+TXN-104881,16/03/2026,Tamale Central,Northern Region,Rita Kpodo,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Mobile Money
+TXN-104882,17/03/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Water Dispenser,Kitchen Appliances,1,1450,10,1305,Q12026,Mobile Money
+TXN-104885,17/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Cash
+TXN-104886,17/03/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104887,17/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,32-inch Smart TV,Home Electronics,2,2650,0,5300,Q12026,Mobile Money
+TXN-104889,18/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,10,801,Q12026,Mobile Money
+TXN-104890,18/03/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Extension Board 6-way,Home  Essentials,5,135,5,641.25,Q12026,Mobile Money
+TXN-104893,19/03/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Steam Iron,Personal Care,1,230,0,230,Q12026,Bank Transfer
+TXN-104895,19/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Android Smartphone A15,Phone & Accessories,1,1850,10,1665,Q12026,Card
+TXN-104897,19/03/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Card
+TXN-104899,19/03/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Electric Blender 1.5l,Kitchen Appliances,2,560,5,1064,Q12026,Cash
+TXN-104900,20/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,Mobile Money
+TXN-104903,20/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAH,Phone & Accessories,1,245,0,245,Q12026,Mobile Money
+TXN-104904,20/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q12026,Cash
+TXN-104907,20/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Surge Protector,Home  Essentials,3,175,5,498.75,Q12026,Mobile Money
+TXN-104909,20/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Cash
+TXN-104912,21/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,
+TXN-104915,21/03/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Phone Charger Fast 25W,Phone & Accessories,3,85,5,242.25,Q12026,Mobile Money
+TXN-104916,21/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104919,21/03/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q12026,Card
+TXN-104922,22/03/2026,Tamale Central,Northern Region,,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104923,22/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q12026,Mobile Money
+TXN-104925,23/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104926,23/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q12026,Mobile Money
+TXN-104927,23/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Mosquito Net Double,Home  Essentials,1,120,0,120,Q12026,Cash
+TXN-104928,23/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Bluetooth Speaker Mini,Home Electronics,2,320,10,576,Q12026,Mobile Money
+TXN-104930,24/03/2026,Tamale Central,Northern Region,Rita Kpodo,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q12026,Cash
+TXN-104931,24/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q12026,Bank Transfer
+TXN-104933,24/03/2026,Takoradi Market Circle,Western Region,Yaa Darko,Unknown,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Mobile Money
+TXN-104935,24/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Mobile Money
+TXN-104938,24/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1757.5,Q12026,Card
+TXN-104939,25/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q12026,Mobile Money
+TXN-104941,25/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Feature Phone Basic,Phone & Accessories,2,190,0,380,Q12026,Mobile Money
+TXN-104942,25/03/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Rechargeable LED Lantern,Home Electronics,5,150,0,750,Q12026,Cash
+TXN-104944,25/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Bank Transfer
+TXN-104947,25/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q12026,Mobile Money
+TXN-104949,26/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Cash
+TXN-104951,26/03/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Solar Power Bank 20000mAh,Phone & Accessories,5,245,0,1225,Q12026,Card
+TXN-104953,26/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,10,504,Q12026,Mobile Money
+TXN-104956,27/03/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Feature Phone Basic,Phone & Accessories,1,190,5,180.5,Q12026,Bank Transfer
+TXN-104957,27/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q12026,Card
+TXN-104958,27/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,5,845.5,Q12026,
+TXN-104961,27/03/2026,Tamale Central,Northern Region,Rita Kpodo,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Cash
+TXN-104962,27/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q12026,Cash
+TXN-104964,28/03/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Steam Iron,Personal Care,1,230,0,218.5,Q12026,Mobile Money
+TXN-104966,28/03/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,750,Q12026,Mobile Money
+TXN-104969,28/03/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable LED Lantern,Home Electronics,5,150,0,242.25,Q12026,Cash
+TXN-104970,28/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,3,85,5,85,Q12026,Cash
+TXN-104973,28/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,3330,Q12026,Mobile Money
+TXN-104974,28/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Android Smartphone A15,Phone & Accessories,2,1850,10,520,Q12026,Mobile Money
+TXN-104975,29/03/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Hair Clipper Set,Personal Care,2,260,0,598.5,Q12026,Bank Transfer
+TXN-104976,29/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Electric Kettle,Kitchen Appliances,3,210,5,680,Q12026,Bank Transfer
+TXN-104978,29/03/2026,Cape Coast,Central Region,Issah Nkrumah,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q12026,Cash
+TXN-104981,30/03/2026,Tamale Central,Northern Region,Rita Kpodo,Unknown,Electric Kettle,Kitchen Appliances,2,210,0,420,Q12026,Mobile Money
+TXN-104982,30/03/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Surge Protector,Home  Essentials,1,175,0,157.5,Q12026,Mobile Money
+TXN-104983,30/03/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q12026,Cash
+TXN-104986,30/03/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q12026,Card
+TXN-104987,30/03/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1215,Q12026,Cash
+TXN-104988,30/03/2026,Tamale Central,Northern Region,Rita Kpodo,Unknown,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q12026,Mobile Money
+TXN-104990,30/03/2026,Cape Coast,Central Region,Issah Nkrumah,Unknown,Extension Board 6-way,Home  Essentials,1,135,0,135,Q12026,Mobile Money
+TXN-104993,31/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,DVD Player,Home Electronics,1,410,0,389.5,Q12026,Cash
+TXN-104996,31/03/2026,Accra Mall,Greater Accra Region,,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q12026,Bank Transfer
+TXN-104999,31/03/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q12026,Mobile Money
+TXN-105002,01/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105004,01/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Electric Blender 1.5l,Kitchen Appliances,1,560,5,532,Q22026,Bank Transfer
+TXN-105006,02/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Bluetooth Speaker Mini,Home Electronics,3,320,10,864,Q22026,Card
+TXN-105007,02/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Mobile Money
+TXN-105008,02/04/2026,Kumasi Adum,Ashanti Region,,Unknown,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Cash
+TXN-105009,02/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105012,02/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Mobile Money
+TXN-105015,02/04/2026,Kumasi Adum,Ashanti Region,,Returning,Mosquito Net Double,Home  Essentials,3,120,0,360,Q22026,Cash
+TXN-105018,02/04/2026,Tamale Central,Northern Region,Rita Kpodo,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105021,02/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q22026,Cash
+TXN-105022,03/04/2026,Cape Coast,Central Region,Mariam Agyeman,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q22026,Mobile Money
+TXN-105025,03/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Bank Transfer
+TXN-105027,04/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105028,04/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Android Smartphone A15,Phone & Accessories,2,1850,0,3700,Q22026,Card
+TXN-105030,04/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q22026,Card
+TXN-105033,04/04/2026,Cape Coast,Central Region,Mariam Agyeman,New,Rechargeable Standing Fan,Home Electronics,1,680,10,612,Q22026,Bank Transfer
+TXN-105035,04/04/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Cash
+TXN-105037,05/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q22026,Cash
+TXN-105038,06/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105041,06/04/2026,Cape Coast,Central Region,Issah Nkrumah,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Bank Transfer
+TXN-105044,06/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Mosquito Net Double,Home  Essentials,1,120,10,108,Q22026,Mobile Money
+TXN-105046,06/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Steam Iron,Personal Care,2,230,0,460,Q22026,Mobile Money
+TXN-105047,06/04/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q22026,Cash
+TXN-105048,06/04/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105050,07/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Extension Board 6-way,Home  Essentials,2,135,0,270,Q22026,Cash
+TXN-105053,07/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Card
+TXN-105054,07/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Cash
+TXN-105057,07/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,2,210,0,420,Q22026,Mobile Money
+TXN-105058,07/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q22026,Mobile Money
+TXN-105060,07/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,10,441,Q22026,Mobile Money
+TXN-105063,07/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Mobile Money
+TXN-105065,07/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Mosquito Net Double,Home  Essentials,1,120,5,114,Q22026,Cash
+TXN-105068,08/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,32-inch Smart TV,Home Electronics,1,2650,10,2385,Q22026,Card
+TXN-105070,08/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Microwave Oven 20L,Kitchen Appliances,1,1350,10,1215,Q22026,Mobile Money
+TXN-105072,08/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Unknown,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q22026,Bank Transfer
+TXN-105073,08/04/2026,Cape Coast,Central Region,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q22026,Mobile Money
+TXN-105075,08/04/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Electric Kettle,Kitchen Appliances,1,210,5,199.5,Q22026,Mobile Money
+TXN-105076,08/04/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Mobile Money
+TXN-105079,08/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Surge Protector,Home  Essentials,3,175,0,525,Q22026,Card
+TXN-105080,08/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105083,09/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105085,09/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Cash
+TXN-105086,09/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Feature Phone Basic,Phone & Accessories,1,190,5,180.5,Q22026,Card
+TXN-105088,09/04/2026,Accra Mall,Greater Accra,Patience Bonsu,Unknown,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Mobile Money
+TXN-105090,10/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105092,10/04/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Solar Power Bank 20000mAh,Phone & Accessories,3,245,0,735,Q22026,Mobile Money
+TXN-105094,10/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105096,10/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105098,10/04/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Card
+TXN-105099,10/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Hair Clipper Set,Personal Care,2,260,0,520,Q22026,Mobile Money
+TXN-105101,10/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Cash
+TXN-105103,11/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,10,76.5,Q22026,Mobile Money
+TXN-105104,11/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Mosquito Net Double,Home  Essentials,4,120,10,432,Q22026,Mobile Money
+TXN-105106,11/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Feature Phone Basic,Phone & Accessories,3,190,0,570,Q22026,
+TXN-105109,11/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Unknown,Bluetooth Speaker Mini,Home Electronics,5,320,10,1440,Q22026,Mobile Money
+TXN-105110,11/04/2026,Tamale Central,Northern Region,Rita Kpodo,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,5,845.5,Q22026,Cash
+TXN-105112,12/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Mobile Money
+TXN-105114,12/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105115,12/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Hair Clipper Set,Personal Care,4,260,0,1040,Q22026,Mobile Money
+TXN-105118,12/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Steam Iron,Personal Care,2,230,0,460,Q22026,Mobile Money
+TXN-105119,12/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,10,76.5,Q22026,Cash
+TXN-105121,13/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Microwave Oven 20L,Kitchen Appliances,1,1350,5,1282.5,Q22026,Cash
+TXN-105122,13/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q22026,Mobile Money
+TXN-105124,13/04/2026,Cape Coast,Central Region,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q22026,Cash
+TXN-105127,13/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,2,210,5,399,Q22026,Mobile Money
+TXN-105130,13/04/2026,Tamale Central,Northern Region,Rita Kpodo,New,Phone Charger Fast 25W,Phone & Accessories,2,85,5,161.5,Q22026,Card
+TXN-105133,13/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Mobile Money
+TXN-105134,14/04/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Cash
+TXN-105135,14/04/2026,Cape Coast,Central Region,Issah Nkrumah,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,76.5,Q22026,Cash
+TXN-105138,14/04/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Hair Clipper Set,Personal Care,5,260,5,1235,Q22026,Cash
+TXN-105140,14/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable Standing Fan,Home Electronics,2,680,0,1292,Q22026,Card
+TXN-105142,14/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Hair Clipper Set,Personal Care,1,260,0,260,Q22026,Cash
+TXN-105145,14/04/2026,Tamale Central,Northern Region,Rita Kpodo,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Mobile Money
+TXN-105148,14/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q22026,Cash
+TXN-105151,14/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Extension Board 6-way,Home  Essentials,2,135,0,270,Q22026,Mobile Money
+TXN-105152,14/04/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Mobile Money
+TXN-105154,14/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Feature Phone Basic,Phone & Accessories,1,190,10,171,Q22026,Mobile Money
+TXN-105155,15/04/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Card
+TXN-105156,15/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable Standing Fan,Home Electronics,1,680,0,646,Q22026,Cash
+TXN-105159,16/04/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105162,16/04/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q22026,Card
+TXN-105163,16/04/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q22026,Mobile Money
+TXN-105164,17/04/2026,Cape Coast,Central Region,,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Mobile Money
+TXN-105167,17/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q22026,Mobile Money
+TXN-105170,17/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q22026,Mobile Money
+TXN-105171,17/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q22026,Cash
+TXN-105173,17/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105176,18/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,2,135,0,270,Q22026,Mobile Money
+TXN-105177,18/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Cash
+TXN-105178,18/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105180,18/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Feature Phone Basic,Phone & Accessories,1,190,5,180.5,Q22026,Cash
+TXN-105182,18/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Hair Clipper Set,Personal Care,1,260,0,260,Q22026,Card
+TXN-105184,18/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Extension Board 6-way,Home  Essentials,1,135,0,121.5,Q22026,Cash
+TXN-105186,19/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Card
+TXN-105188,19/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,80.75,Q22026,Mobile Money
+TXN-105189,19/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105191,20/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Feature Phone Basic,Phone & Accessories,3,190,10,513,Q22026,Mobile Money
+TXN-105194,20/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Solar Power Bank 20000mAh,Phone & Accessories,5,245,5,1163.75,Q22026,Cash
+TXN-105196,20/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Mobile Money
+TXN-105198,20/04/2026,Cape Coast,Central Region,Issah Nkrumah,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Mobile Money
+TXN-105199,20/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Surge Protector,Home  Essentials,2,175,0,350,Q22026,Mobile Money
+TXN-105202,20/04/2026,Accra Mall,Greater Accra Region,,Returning,Phone Charger Fast 25W,Phone & Accessories,3,85,5,242.25,Q22026,Cash
+TXN-105205,20/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Feature Phone Basic,Phone & Accessories,2,190,0,380,Q22026,Cash
+TXN-105208,21/04/2026,Cape Coast,Central Region,Mariam Agyeman,New,Microwave Oven 20L,Kitchen Appliances,2,1350,0,2700,Q22026,Cash
+TXN-105210,21/04/2026,Cape Coast,Central Region,Issah Nkrumah,New,Electric Blender 1.5l,Kitchen Appliances,1,560,5,532,Q22026,Card
+TXN-105213,21/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,DVD Player,Home Electronics,1,410,0,410,Q22026,Cash
+TXN-105214,21/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,64,Q22026,Card
+TXN-105216,21/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Mobile Money
+TXN-105217,21/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q22026,Cash
+TXN-105218,21/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q22026,Mobile Money
+TXN-105221,22/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Steam Iron,Personal Care,1,230,0,230,Q22026,
+TXN-105223,22/04/2026,Accra Mall,Greater Accra Region,,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q22026,Cash
+TXN-105225,22/04/2026,Tamale Central,Northern Region,Rita Kpodo,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,10,220.5,Q22026,Mobile Money
+TXN-105228,23/04/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Card
+TXN-105231,23/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,DVD Player,Home Electronics,1,410,0,410,Q22026,Mobile Money
+TXN-105234,23/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105236,23/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q22026,Card
+TXN-105238,23/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,Unknown,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105239,23/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q22026,Mobile Money
+TXN-105240,23/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q22026,Card
+TXN-105242,23/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Bank Transfer
+TXN-105244,23/04/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,32-inch Smart TV,Home Electronics,1,2650,5,2517.5,Q22026,Mobile Money
+TXN-105245,24/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,DVD Player,Home Electronics,1,410,5,389.5,Q22026,Mobile Money
+TXN-105247,24/04/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Cash
+TXN-105249,24/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q22026,Cash
+TXN-105250,24/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Extension Board 6-way,Home  Essentials,1,135,0,1850,Q22026,Mobile Money
+TXN-105253,24/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,135,Q22026,Cash
+TXN-105255,24/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,890,Q22026,Mobile Money
+TXN-105257,24/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,490,Q22026,Mobile Money
+TXN-105260,25/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,DVD Player,Home Electronics,1,410,0,389.5,Q22026,Mobile Money
+TXN-105262,25/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q22026,Mobile Money
+TXN-105263,25/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Cash
+TXN-105264,25/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,10,801,Q22026,Bank Transfer
+TXN-105266,26/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Feature Phone Basic,Phone & Accessories,1,190,5,180.5,Q22026,Bank Transfer
+TXN-105267,26/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,1,150,10,135,Q22026,Cash
+TXN-105270,26/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105273,27/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q22026,Card
+TXN-105274,27/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Electric Kettle,Kitchen Appliances,1,210,5,199.5,Q22026,Mobile Money
+TXN-105276,27/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAH,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105279,27/04/2026,Cape Coast,Central Region,Mariam Agyeman,New,Bluetooth Speaker Mini,Home Electronics,4,320,5,1216,Q22026,Cash
+TXN-105282,27/04/2026,Tamale Central,Northern Region,Rita Kpodo,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q22026,Mobile Money
+TXN-105284,27/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Mobile Money
+TXN-105287,27/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Hair Clipper Set,Personal Care,1,260,0,260,Q22026,
+TXN-105290,28/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Hair Clipper Set,Personal Care,3,260,5,741,Q22026,Card
+TXN-105293,28/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Bluetooth Speaker Mini,Home Electronics,3,320,0,960,Q22026,
+TXN-105295,28/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Feature Phone Basic,Phone & Accessories,5,190,10,855,Q22026,Card
+TXN-105296,28/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Mobile Money
+TXN-105297,28/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105300,28/04/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Bluetooth Speaker Mini,Home Electronics,3,320,0,960,Q22026,Mobile Money
+TXN-105303,28/04/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105304,28/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q22026,Bank Transfer
+TXN-105306,28/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105309,29/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Cash
+TXN-105312,29/04/2026,Cape Coast,Central Region,,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Mobile Money
+TXN-105313,29/04/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,10,2385,Q22026,Card
+TXN-105314,29/04/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Mobile Money
+TXN-105317,29/04/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105320,29/04/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q22026,Card
+TXN-105321,29/04/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Extension Board 6-way,Home  Essentials,1,135,10,121.5,Q22026,Cash
+TXN-105323,29/04/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Mobile Money
+TXN-105326,01/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,2,680,0,1360,Q22026,Cash
+TXN-105327,01/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Cash
+TXN-105329,01/05/2026,Cape Coast,Central Region,Mariam Agyeman,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105331,02/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Surge Protector,Home  Essentials,2,175,0,350,Q22026,Mobile Money
+TXN-105333,02/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105336,02/05/2026,Cape Coast,Central Region,Issah Nkrumah,New,Electric Kettle,Kitchen Appliances,2,210,0,420,Q22026,Cash
+TXN-105339,02/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rice Cooker 1.8L,Kitchen Appliances,2,495,0,990,Q22026,Mobile Money
+TXN-105340,02/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105343,02/05/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q22026,Card
+TXN-105344,02/05/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105345,02/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q22026,Card
+TXN-105347,02/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105349,02/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,DVD Player,Home Electronics,1,410,0,410,Q22026,Mobile Money
+TXN-105351,03/05/2026,Tamale Central,Northern Region,Rita Kpodo,Unknown,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Mobile Money
+TXN-105354,03/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q22026,Cash
+TXN-105355,03/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Hair Clipper Set,Personal Care,1,260,0,260,Q22026,Cash
+TXN-105356,03/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q22026,Card
+TXN-105358,03/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q22026,Cash
+TXN-105360,03/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,32-inch Smart TV,Home Electronics,2,2650,0,5300,Q22026,Mobile Money
+TXN-105362,04/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Cash
+TXN-105363,04/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Extension Board 6-way,Home  Essentials,2,135,0,270,Q22026,Cash
+TXN-105365,04/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Cash
+TXN-105367,05/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Cash
+TXN-105370,05/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q22026,Cash
+TXN-105371,05/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105372,05/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Mobile Money
+TXN-105375,05/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q22026,Mobile Money
+TXN-105378,06/05/2026,Takoradi Market Circle,Western Region,,Unknown,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105380,06/05/2026,Kumasi Adum,Ashanti Region,,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Mobile Money
+TXN-105383,06/05/2026,Cape Coast,Central Region,Mariam Agyeman,New,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q22026,Cash
+TXN-105385,06/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105388,07/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,3,245,5,698.25,Q22026,Mobile Money
+TXN-105389,07/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Extension Board 6-way,Home  Essentials,1,135,5,128.25,Q22026,Cash
+TXN-105392,07/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105393,07/05/2026,Accra Mall,Greater Accra,Zainab Ankrah,Returning,Electric Kettle,Kitchen Appliances,1,210,5,199.5,Q22026,Bank Transfer
+TXN-105396,08/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,4,245,0,980,Q22026,Cash
+TXN-105397,08/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q22026,Mobile Money
+TXN-105398,08/05/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Bluetooth Speaker Mini,Home Electronics,4,320,0,1280,Q22026,Mobile Money
+TXN-105401,08/05/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Mobile Money
+TXN-105402,08/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Steam Iron,Personal Care,1,230,0,230,Q22026,Mobile Money
+TXN-105403,08/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q22026,Mobile Money
+TXN-105405,08/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,
+TXN-105406,08/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Phone Charger Fast 25W,Phone & Accessories,5,85,0,403.75,Q22026,Cash
+TXN-105407,08/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q22026,
+TXN-105409,08/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Card
+TXN-105410,09/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105413,09/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Steam Iron,Personal Care,1,230,0,230,Q22026,Cash
+TXN-105414,09/05/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q22026,Card
+TXN-105417,09/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Mobile Money
+TXN-105419,10/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Mobile Money
+TXN-105422,11/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Cash
+TXN-105423,11/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q22026,Mobile Money
+TXN-105425,11/05/2026,Accra Mall,Greater Accra,Zainab Ankrah,Returning,Extension Board 6-way,Home  Essentials,1,135,10,121.5,Q22026,Mobile Money
+TXN-105428,11/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,3,245,5,698.25,Q22026,Cash
+TXN-105430,11/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Phone Charger Fast 25W,Phone & Accessories,3,85,0,255,Q22026,Card
+TXN-105433,11/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAH,Phone & Accessories,2,245,5,465.5,Q22026,
+TXN-105434,11/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Cash
+TXN-105436,12/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Cash
+TXN-105437,12/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q22026,Cash
+TXN-105439,12/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q22026,Cash
+TXN-105442,12/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,DVD Player,Home Electronics,1,410,10,369,Q22026,Card
+TXN-105443,12/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,10,1215,Q22026,Mobile Money
+TXN-105444,12/05/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105446,13/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Hair Clipper Set,Personal Care,2,260,0,468,Q22026,Mobile Money
+TXN-105449,13/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Feature Phone Basic,Phone & Accessories,2,190,0,380,Q22026,Cash
+TXN-105450,13/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q22026,Card
+TXN-105453,14/05/2026,Cape Coast,Central Region,Issah Nkrumah,Unknown,Solar Power Bank 20000mAh,Phone & Accessories,5,245,0,1225,Q22026,Card
+TXN-105454,14/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Card
+TXN-105455,14/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable LED Lantern,Home Electronics,2,150,5,285,Q22026,Card
+TXN-105456,14/05/2026,Tamale Central,Northern Region,Rita Kpodo,New,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q22026,Cash
+TXN-105457,14/05/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Extension Board 6-way,Home  Essentials,2,135,0,270,Q22026,Card
+TXN-105459,14/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q22026,Cash
+TXN-105460,14/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Mobile Money
+TXN-105462,14/05/2026,Cape Coast,Central Region,Issah Nkrumah,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Card
+TXN-105465,14/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Hair Clipper Set,Personal Care,3,260,0,780,Q22026,Mobile Money
+TXN-105466,15/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q22026,Card
+TXN-105467,15/05/2026,Cape Coast,Central Region,Mariam Agyeman,New,32-inch Smart TV,Home Electronics,1,2650,5,2517.5,Q22026,Cash
+TXN-105470,15/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Card
+TXN-105473,16/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,DVD Player,Home Electronics,1,410,0,410,Q22026,Mobile Money
+TXN-105475,16/05/2026,Cape Coast,Central Region,Issah Nkrumah,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Mobile Money
+TXN-105476,16/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q22026,Cash
+TXN-105477,16/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Card
+TXN-105478,16/05/2026,Tamale Central,Northern Region,Rita Kpodo,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Mobile Money
+TXN-105480,16/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Gas Cooker 2-burner,Kitchen Appliances,2,890,0,1780,Q22026,Cash
+TXN-105482,16/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Blender 1.5l,Kitchen Appliances,1,560,5,532,Q22026,Card
+TXN-105483,16/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Card
+TXN-105485,16/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Kettle,Kitchen Appliances,5,210,0,1050,Q22026,Cash
+TXN-105487,16/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Hair Clipper Set,Personal Care,3,260,0,780,Q22026,Cash
+TXN-105490,16/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,32-inch Smart TV,Home Electronics,2,2650,10,4770,Q22026,Cash
+TXN-105491,16/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Mobile Money
+TXN-105493,17/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105496,17/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Feature Phone Basic,Phone & Accessories,2,190,0,380,Q22026,Mobile Money
+TXN-105497,17/05/2026,Accra Mall,Greater Accra Region,Alhassan Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Mobile Money
+TXN-105498,17/05/2026,Kumasi Adum,Ashanti Region,Zainab Ankrah,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q22026,Cash
+TXN-105501,17/05/2026,Cape Coast,Central Region,Godfred Dzeble,New,DVD Player,Home Electronics,1,410,0,410,Q22026,Mobile Money
+TXN-105504,17/05/2026,Accra Mall,Greater Accra Region,,New,32-inch Smart TV,Home Electronics,2,2650,5,5035,Q22026,Mobile Money
+TXN-105506,18/05/2026,Cape Coast,Central Region,Patience Bonsu,,Mosquito Net Double,Home  Essentials,1,120,10,108,Q22026,Mobile Money
+TXN-105509,18/05/2026,Cape Coast,Central Region,Mariam Agyeman,New,Hair Clipper Set,Personal Care,1,260,0,247,Q22026,Cash
+TXN-105512,18/05/2026,Accra Mall,Greater Accra Region,Issah Nkrumah,New,Rechargeable Standing Fan,Home Electronics,2,680,5,1292,Q22026,Mobile Money
+TXN-105513,19/05/2026,Takoradi Market Circle,Western Region,Zainab Ankrah,Returning,Steam Iron,Personal Care,1,230,0,230,Q22026,Mobile Money
+TXN-105516,19/05/2026,Accra Mall,Greater Accra Region,Yaa Darko,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105518,19/05/2026,Tamale Central,Northern Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Card
+TXN-105520,19/05/2026,Kumasi Adum,Ashanti Region,Eunice Alhassan,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Cash
+TXN-105523,19/05/2026,Cape Coast,Central Region,Alhassan Bonsu,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q22026,Card
+TXN-105525,19/05/2026,Takoradi Market Circle,Western Region,Mariam Agyeman,Returning,Steam Iron,Personal Care,1,230,0,230,Q22026,Mobile Money
+TXN-105528,20/05/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Card
+TXN-105530,20/05/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Feature Phone Basic,Phone & Accessories,2,190,10,342,Q22026,Mobile Money
+TXN-105533,20/05/2026,Accra Mall,Greater Accra,Zainab Ankrah,Returning,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q22026,Mobile Money
+TXN-105535,20/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q22026,Bank Transfer
+TXN-105536,20/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q22026,Mobile Money
+TXN-105537,21/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Mosquito Net Double,Home  Essentials,5,120,10,540,Q22026,Mobile Money
+TXN-105538,21/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,DVD Player,Home Electronics,1,410,5,389.5,Q22026,Mobile Money
+TXN-105540,21/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105543,21/05/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q22026,Cash
+TXN-105545,21/05/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Surge Protector,Home  Essentials,2,175,5,332.5,Q22026,Mobile Money
+TXN-105548,21/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Mobile Money
+TXN-105549,21/05/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Rechargeable LED Lantern,Home Electronics,2,150,5,285,Q22026,Mobile Money
+TXN-105550,22/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,532,Q22026,Cash
+TXN-105552,22/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rechargeable LED Lantern,Home Electronics,1,150,10,135,Q22026,Mobile Money
+TXN-105554,22/05/2026,Cape Coast,Central Region,Mariam Agyeman,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q22026,Mobile Money
+TXN-105555,22/05/2026,Cape Coast,Central Region,Issah Nkrumah,New,Surge Protector,Home  Essentials,1,175,0,175,Q22026,Card
+TXN-105557,22/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105558,23/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105559,23/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable LED Lantern,Home Electronics,2,150,10,270,Q22026,Card
+TXN-105560,23/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q22026,Card
+TXN-105562,23/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Card
+TXN-105564,24/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Card
+TXN-105565,24/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Steam Iron,Personal Care,5,230,0,1150,Q22026,Card
+TXN-105567,24/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Extension Board 6-way,Home  Essentials,2,135,5,256.5,Q22026,Cash
+TXN-105569,24/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q22026,Mobile Money
+TXN-105572,25/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Card
+TXN-105575,25/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Hair Clipper Set,Personal Care,1,260,0,520,Q22026,Mobile Money
+TXN-105578,25/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Electric Kettle,Kitchen Appliances,4,210,10,756,Q22026,Mobile Money
+TXN-105579,26/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Hair Clipper Set,Personal Care,4,260,0,1040,Q22026,Mobile Money
+TXN-105581,26/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105584,27/05/2026,Cape Coast,Central Region,Mariam Agyeman,Unknown,Solar Power Bank 20000mAh,Phone & Accessories,4,245,0,980,Q22026,Mobile Money
+TXN-105585,27/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,10,445.5,Q22026,Mobile Money
+TXN-105587,27/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,5,85,0,425,Q22026,Card
+TXN-105590,27/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q22026,
+TXN-105591,28/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105594,28/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Mobile Money
+TXN-105597,28/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,845.5,Q22026,Cash
+TXN-105598,28/05/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Bluetooth Speaker Mini,Home Electronics,2,320,0,576,Q22026,
+TXN-105599,28/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q22026,Card
+TXN-105601,28/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Extension Board 6-way,Home  Essentials,5,135,0,675,Q22026,Card
+TXN-105603,29/05/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,10,504,Q22026,Mobile Money
+TXN-105604,29/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Bluetooth Speaker Mini,Home Electronics,1,320,10,288,Q22026,Mobile Money
+TXN-105606,29/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Surge Protector,Home  Essentials,2,175,0,350,Q22026,Bank Transfer
+TXN-105609,29/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105610,29/05/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,142.5,Q22026,Mobile Money
+TXN-105612,29/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q22026,Mobile Money
+TXN-105613,29/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Cash
+TXN-105616,29/05/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1757.5,Q22026,Mobile Money
+TXN-105618,30/05/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Bank Transfer
+TXN-105621,30/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Card
+TXN-105622,30/05/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Mosquito Net Double,Home  Essentials,1,120,0,120,Q22026,Cash
+TXN-105624,30/05/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Feature Phone Basic,Phone & Accessories,1,190,5,180.5,Q22026,Cash
+TXN-105625,30/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Extension Board 6-way,Home  Essentials,5,135,5,641.25,Q22026,Mobile Money
+TXN-105627,30/05/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Cash
+TXN-105630,31/05/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Gas Cooker 2-burner,Kitchen Appliances,2,890,0,1780,Q22026,Cash
+TXN-105633,31/05/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q22026,Mobile Money
+TXN-105636,01/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Hair Clipper Set,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105637,01/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Phone Charger Fast 25W,Personal Care,1,260,0,260,Q22026,Card
+TXN-105638,01/06/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Hair Clipper Set,Phone & Accessories,1,85,5,80.75,Q22026,Cash
+TXN-105640,01/06/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Phone Charger Fast 25W,Personal Care,2,260,0,520,Q22026,Cash
+TXN-105642,01/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Unknown,Phone & Accessories,2,85,0,170,Q22026,Cash
+TXN-105645,02/06/2026,Tamale Central,Northern Region,Rita Kpodo,New,Mosquito Net Double,Home  Essentials,3,120,5,342,Q22026,Card
+TXN-105647,03/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Unknown,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q22026,Card
+TXN-105648,03/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Mobile Money
+TXN-105650,03/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Steam Iron,Personal Care,2,230,0,460,Q22026,
+TXN-105652,03/06/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Mosquito Net Double,Home  Essentials,2,120,0,240,Q22026,Bank Transfer
+TXN-105653,03/06/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Mosquito Net Double,Home  Essentials,2,120,0,240,Q22026,Cash
+TXN-105655,03/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q22026,Mobile Money
+TXN-105658,03/06/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Steam Iron,Personal Care,1,230,10,207,Q22026,Cash
+TXN-105660,04/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Cash
+TXN-105663,04/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Mobile Money
+TXN-105664,04/06/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105665,04/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,10,1665,Q22026,Card
+TXN-105667,04/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Cash
+TXN-105669,05/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Bank Transfer
+TXN-105671,05/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105673,05/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Cash
+TXN-105675,05/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Extension Board 6-way,Home  Essentials,3,135,0,405,Q22026,Card
+TXN-105678,05/06/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,5,161.5,Q22026,Mobile Money
+TXN-105679,05/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,4,135,0,540,Q22026,Cash
+TXN-105680,05/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q22026,Cash
+TXN-105681,05/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105684,05/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105685,05/06/2026,Cape Coast,Central Region,Mariam Agyeman,New,Water Dispenser,Kitchen Appliances,1,1450,0,1377.5,Q22026,Card
+TXN-105688,05/06/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Mosquito Net Double,Home  Essentials,2,120,0,240,Q22026,Card
+TXN-105691,06/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Mobile Money
+TXN-105693,06/06/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Mosquito Net Double,Home  Essentials,5,120,0,600,Q22026,Mobile Money
+TXN-105694,06/06/2026,Cape Coast,Central Region,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q22026,Cash
+TXN-105697,07/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,2,150,5,285,Q22026,Mobile Money
+TXN-105699,07/06/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Card
+TXN-105701,07/06/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Rechargeable LED Lantern,Home Electronics,3,150,0,450,Q22026,Card
+TXN-105704,08/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Cash
+TXN-105707,08/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Hair Clipper Set,Personal Care,5,260,0,1300,Q22026,Mobile Money
+TXN-105708,08/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rechargeable LED Lantern,Home Electronics,4,150,0,600,Q22026,Card
+TXN-105710,08/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Cash
+TXN-105712,09/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Hair Clipper Set,Personal Care,1,260,10,234,Q22026,Card
+TXN-105713,09/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q22026,Card
+TXN-105715,09/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105716,09/06/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105719,09/06/2026,Cape Coast,Central Region,Mariam Agyeman,New,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q22026,Mobile Money
+TXN-105722,09/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAH,Phone & Accessories,1,245,0,245,Q22026,Bank Transfer
+TXN-105724,09/06/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Steam Iron,Personal Care,1,230,0,230,Q22026,Card
+TXN-105725,10/06/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Phone Charger Fast 25W,Phone & Accessories,5,85,0,425,Q22026,Cash
+TXN-105726,10/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable Standing Fan,Home Electronics,2,680,0,1360,Q22026,Mobile Money
+TXN-105727,10/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,1020,Q22026,Card
+TXN-105728,10/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q22026,Mobile Money
+TXN-105730,11/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,1,135,5,128.25,Q22026,Mobile Money
+TXN-105733,11/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Feature Phone Basic,Phone & Accessories,2,190,0,380,Q22026,Mobile Money
+TXN-105734,11/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Feature Phone Basic,Phone & Accessories,2,190,5,380,Q22026,Mobile Money
+TXN-105737,11/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Hair Clipper Set,Personal Care,3,260,0,741,Q22026,Cash
+TXN-105740,11/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,245,Q22026,Cash
+TXN-105742,12/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,,80.75,Q22026,Cash
+TXN-105744,12/06/2026,Cape Coast,Central Region,Mariam Agyeman,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Mobile Money
+TXN-105745,12/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,32-inch Smart TV,Home Electronics,2,2650,0,5300,Q22026,Cash
+TXN-105746,12/06/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Bank Transfer
+TXN-105748,12/06/2026,Tamale Central,Northern Region,Rita Kpodo,New,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q22026,Mobile Money
+TXN-105750,12/06/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Bank Transfer
+TXN-105751,12/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Cash
+TXN-105753,12/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Steam Iron,Personal Care,2,230,5,437,Q22026,Mobile Money
+TXN-105756,13/06/2026,Cape Coast,Central Region,Issah Nkrumah,Unknown,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105757,13/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Mobile Money
+TXN-105760,14/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable LED Lantern,Home Electronics,5,150,0,750,Q22026,Cash
+TXN-105762,14/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Steam Iron,Personal Care,2,230,0,460,Q22026,Card
+TXN-105765,15/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q22026,Card
+TXN-105768,15/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Solar Power Bank 20000mAH,Phone & Accessories,5,245,0,1225,Q22026,Mobile Money
+TXN-105769,15/06/2026,Cape Coast,Central Region,Issah Nkrumah,New,Steam Iron,Personal Care,1,230,5,218.5,Q22026,Cash
+TXN-105771,15/06/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Hair Clipper Set,Personal Care,1,260,0,260,Q22026,Card
+TXN-105774,16/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,microwave oven 20l,Kitchen Appliances,1,1350,10,1215,Q22026,Mobile Money
+TXN-105775,16/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q22026,Mobile Money
+TXN-105777,16/06/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Electric Kettle,Kitchen Appliances,4,210,5,798,Q22026,Mobile Money
+TXN-105778,16/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Steam Iron,Personal Care,1,230,0,230,Q22026,Mobile Money
+TXN-105779,17/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Bank Transfer
+TXN-105782,17/06/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Mobile Money
+TXN-105784,17/06/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Extension Board 6-way,Home  Essentials,2,135,0,270,Q22026,Card
+TXN-105785,18/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Hair Clipper Set,Personal Care,2,260,0,520,Q22026,Bank Transfer
+TXN-105787,18/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q22026,Cash
+TXN-105789,18/06/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105791,18/06/2026,Cape Coast,Central Region,Issah Nkrumah,Unknown,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105794,18/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105796,18/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105798,19/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,5,245,0,1225,Q22026,Mobile Money
+TXN-105800,19/06/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,
+TXN-105802,19/06/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q22026,Cash
+TXN-105805,20/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q22026,Mobile Money
+TXN-105807,20/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Steam Iron,Personal Care,1,230,0,230,Q22026,Mobile Money
+TXN-105808,20/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Extension Board 6-way,Home  Essentials,1,135,10,121.5,Q22026,Card
+TXN-105809,20/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Card
+TXN-105810,20/06/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q22026,Mobile Money
+TXN-105813,20/06/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q22026,Card
+TXN-105814,20/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q22026,Cash
+TXN-105816,20/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,5,85,0,425,Q22026,Card
+TXN-105819,21/06/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Bank Transfer
+TXN-105822,21/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105824,22/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable Standing Fan,Home Electronics,1,680,10,612,Q22026,Card
+TXN-105827,22/06/2026,Cape Coast,Central Region,Issah Nkrumah,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q22026,Mobile Money
+TXN-105830,22/06/2026,Accra Mall,Greater Accra Region,,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Cash
+TXN-105831,22/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,2,495,0,990,Q22026,Mobile Money
+TXN-105833,22/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q22026,Mobile Money
+TXN-105836,22/06/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105837,22/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Mobile Money
+TXN-105839,22/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q22026,Cash
+TXN-105842,23/06/2026,Cape Coast,Central Region,Issah Nkrumah,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Mobile Money
+TXN-105844,23/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,5,465.5,Q22026,Card
+TXN-105845,23/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,4,85,0,340,Q22026,Cash
+TXN-105846,23/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q22026,Mobile Money
+TXN-105848,23/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,3,85,0,255,Q22026,Cash
+TXN-105849,24/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q22026,Card
+TXN-105851,24/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,5,845.5,Q22026,Cash
+TXN-105854,24/06/2026,Cape Coast,Central Region,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105857,24/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q22026,Cash
+TXN-105860,24/06/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,10,288,Q22026,Cash
+TXN-105862,25/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q22026,Mobile Money
+TXN-105864,26/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,5,845.5,Q22026,Bank Transfer
+TXN-105865,26/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,5,845.5,Q22026,Cash
+TXN-105866,26/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Kettle,Kitchen Appliances,2,210,0,420,Q22026,Cash
+TXN-105869,26/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105870,26/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105873,26/06/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q22026,Mobile Money
+TXN-105875,27/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q22026,Mobile Money
+TXN-105877,27/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,10,445.5,Q22026,Mobile Money
+TXN-105878,27/06/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Mosquito Net Double,Home  Essentials,1,120,5,114,Q22026,Mobile Money
+TXN-105880,28/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q22026,Bank Transfer
+TXN-105882,28/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Unknown,Mosquito Net Double,Home  Essentials,4,120,5,114,Q22026,Bank Transfer
+TXN-105883,28/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Mosquito Net Double,Home  Essentials,2,120,0,480,Q22026,Cash
+TXN-105884,29/06/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,441,Q22026,Cash
+TXN-105887,29/06/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,1,135,0,270,Q22026,Card
+TXN-105888,30/06/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable LED Lantern,Home Electronics,,150,0,150,Q22026,Mobile Money
+TXN-105890,30/06/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q22026,Mobile Money
+TXN-105892,30/06/2026,Cape Coast,Central Region,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,2,245,10,441,Q22026,Cash
+TXN-105894,30/06/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q22026,Cash
+TXN-105895,01/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q32026,Card
+TXN-105897,01/07/2026,Accra Mall,Greater Accra,Zainab Ankrah,New,Mosquito Net Double,Home  Essentials,3,120,0,360,Q32026,
+TXN-105900,01/07/2026,Accra Mall,Greater Accra,Zainab Ankrah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Bank Transfer
+TXN-105901,01/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Electric Blender 1.5l,Kitchen Appliances,1,560,10,504,Q32026,Cash
+TXN-105904,02/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,Card
+TXN-105906,02/07/2026,Cape Coast,Central Region,Mariam Agyeman,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-105909,02/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Cash
+TXN-105910,02/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Surge Protector,Home  Essentials,2,175,0,350,Q32026,Mobile Money
+TXN-105912,02/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-105914,02/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,Mobile Money
+TXN-105915,02/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Mobile Money
+TXN-105916,02/07/2026,Cape Coast,Central Region,Mariam Agyeman,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-105917,03/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Card
+TXN-105920,03/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Card
+TXN-105922,03/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-105924,04/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q32026,Mobile Money
+TXN-105927,04/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,Mobile Money
+TXN-105928,04/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,2,210,0,420,Q32026,Card
+TXN-105931,04/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-105934,04/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q32026,Cash
+TXN-105937,04/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,32-inch Smart TV,Home Electronics,1,2650,5,2517.5,Q32026,Card
+TXN-105940,04/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,Cash
+TXN-105942,05/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable Standing Fan,Home Electronics,2,680,0,1360,Q32026,Mobile Money
+TXN-105944,05/07/2026,Cape Coast,Central Region,Issah Nkrumah,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Cash
+TXN-105946,05/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Home Electronics,2,680,0,1360,Q32026,Cash
+TXN-105947,05/07/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Card
+TXN-105948,05/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q32026,Cash
+TXN-105949,05/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Cash
+TXN-105952,05/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Mobile Money
+TXN-105954,06/07/2026,Cape Coast,Central Region,Issah Nkrumah,New,Electric Kettle,Kitchen Appliances,2,210,0,420,Q32026,Mobile Money
+TXN-105955,07/07/2026,Tamale Central,Northern Region,Rita Kpodo,New,Gas Cooker 2-burner,Kitchen Appliances,2,890,5,1691,Q32026,Mobile Money
+TXN-105956,08/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q32026,Cash
+TXN-105957,08/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Unknown,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Card
+TXN-105959,08/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,1,210,10,189,Q32026,Card
+TXN-105962,08/07/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Hair Clipper Set,Personal Care,4,260,10,936,Q32026,Cash
+TXN-105965,09/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,32-inch Smart TV,Home Electronics,1,2650,5,2517.5,Q32026,Cash
+TXN-105966,10/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-105968,10/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q32026,Mobile Money
+TXN-105970,10/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-105973,10/07/2026,Tamale Central,Northern Region,Rita Kpodo,New,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,
+TXN-105976,11/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Mobile Money
+TXN-105977,11/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,Cash
+TXN-105978,12/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Bank Transfer
+TXN-105980,12/07/2026,Accra Mall,Accra,Patience Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,3,85,0,255,Q32026,Card
+TXN-105982,13/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-105985,13/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Card
+TXN-105986,13/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Cash
+TXN-105988,13/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,1,680,10,612,Q32026,Card
+TXN-105990,13/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Hair Clipper Set,Personal Care,1,260,0,260,Q32026,Cash
+TXN-105991,14/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-105993,14/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q32026,Cash
+TXN-105996,14/07/2026,Cape Coast,Central Region,Issah Nkrumah,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Card
+TXN-105998,14/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q32026,Mobile Money
+TXN-105999,15/07/2026,Kumasi Adum,Ashanti Region,,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Mobile Money
+TXN-106001,15/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Surge Protector,Home  Essentials,2,175,0,350,Q32026,Mobile Money
+TXN-106004,15/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q32026,Mobile Money
+TXN-106006,15/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Cash
+TXN-106008,15/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,5,532,Q32026,Mobile Money
+TXN-106009,15/07/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,Mobile Money
+TXN-106010,15/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable LED Lantern,Home Electronics,1,150,10,135,Q32026,Mobile Money
+TXN-106011,16/07/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Cash
+TXN-106013,16/07/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Cash
+TXN-106014,16/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Mosquito Net Double,Home  Essentials,3,120,0,360,Q32026,Mobile Money
+TXN-106016,16/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q32026,Mobile Money
+TXN-106017,16/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,5,2517.5,Q32026,Card
+TXN-106018,16/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Card
+TXN-106021,16/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Electric Kettle,Kitchen Appliances,3,210,5,598.5,Q32026,Cash
+TXN-106024,17/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q32026,Bank Transfer
+TXN-106026,17/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Android Smartphone A15,Phone & Accessories,1,1850,0,2497.5,Q32026,Mobile Money
+TXN-106027,17/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Mobile Money
+TXN-106029,17/07/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,Mobile Money
+TXN-106031,17/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106033,18/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Mobile Money
+TXN-106035,18/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Mobile Money
+TXN-106036,18/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Mosquito Net Double,Home  Essentials,1,120,5,114,Q32026,Mobile Money
+TXN-106038,18/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Card
+TXN-106040,19/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Extension Board 6-way,Home  Essentials,3,135,0,405,Q32026,Card
+TXN-106043,19/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Mobile Money
+TXN-106046,19/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Hair Clipper Set,Personal Care,2,260,10,468,Q32026,Cash
+TXN-106047,19/07/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Mosquito Net Double,Home  Essentials,2,120,0,216,Q32026,Mobile Money
+TXN-106049,19/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q32026,Mobile Money
+TXN-106052,19/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Kettle,Kitchen Appliances,3,210,0,630,Q32026,Mobile Money
+TXN-106053,19/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-106056,19/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q32026,Cash
+TXN-106058,20/07/2026,Takoradi Market Circle,Northern Region,Yaa Darko,New,Solar Power Bank 20000mAh,Phone & Accessories,4,245,0,980,Q32026,Mobile Money
+TXN-106059,20/07/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Surge Protector,Home  Essentials,3,175,0,525,Q32026,Mobile Money
+TXN-106061,20/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Electric Kettle,Kitchen Appliances,3,210,0,630,Q32026,Cash
+TXN-106062,20/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Cash
+TXN-106064,20/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Mobile Money
+TXN-106066,20/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q32026,Mobile Money
+TXN-106067,20/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q32026,Mobile Money
+TXN-106070,21/07/2026,Cape Coast,Central Region,Issah Nkrumah,New,Water Dispenser,Kitchen Appliances,2,1450,0,2900,Q32026,Mobile Money
+TXN-106073,21/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Steam Iron,Personal Care,2,230,0,460,Q32026,Mobile Money
+TXN-106074,21/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Cash
+TXN-106077,21/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-106079,21/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q32026,Mobile Money
+TXN-106081,21/07/2026,Kumasi Adum,Ashanti Region,,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q32026,Mobile Money
+TXN-106084,22/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Mobile Money
+TXN-106086,22/07/2026,Accra Mall,Greater Accra,Patience Bonsu,Returning,Steam Iron,Personal Care,3,230,0,690,Q32026,Mobile Money
+TXN-106087,22/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Cash
+TXN-106089,22/07/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Mobile Money
+TXN-106091,22/07/2026,Takoradi Market Circle,Western Region,,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Cash
+TXN-106092,23/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,DVD Player,Home Electronics,1,410,0,410,Q32026,Cash
+TXN-106095,23/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q32026,Card
+TXN-106097,24/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Card
+TXN-106098,24/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106099,25/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Mobile Money
+TXN-106101,26/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,DVD Player,Home Electronics,1,410,0,410,Q32026,Mobile Money
+TXN-106103,26/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Mosquito Net Double,Home  Essentials,4,120,5,456,Q32026,Cash
+TXN-106105,26/07/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Cash
+TXN-106108,27/07/2026,Tamale Central,Northern Region,Rita Kpodo,New,Rechargeable LED Lantern,Home Electronics,1,150,5,213.75,Q32026,Bank Transfer
+TXN-106109,27/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Unknown,Electric Kettle,Kitchen Appliances,2,210,0,420,Q32026,Cash
+TXN-106112,27/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,5,135,0,675,Q32026,Mobile Money
+TXN-106115,27/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Electric Blender 1.5l,Kitchen Appliances,1,560,10,504,Q32026,Cash
+TXN-106116,27/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Electric Kettle,Kitchen Appliances,2,210,0,420,Q32026,Mobile Money
+TXN-106118,27/07/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-106121,28/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Hair Clipper Set,Personal Care,1,260,5,247,Q32026,Mobile Money
+TXN-106124,28/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Cash
+TXN-106125,28/07/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q32026,Mobile Money
+TXN-106128,29/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,DVD Player,Home Electronics,1,410,0,410,Q32026,Bank Transfer
+TXN-106129,29/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,3,150,0,450,Q32026,Cash
+TXN-106131,29/07/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Hair Clipper Set,Personal Care,1,260,0,260,Q32026,Cash
+TXN-106134,29/07/2026,Tamale Central,Northern Region,Rita Kpodo,New,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,Mobile Money
+TXN-106137,29/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,32-inch Smart TV,Home Electronics,2,2650,0,5300,Q32026,Cash
+TXN-106138,30/07/2026,Cape Coast,Central Region,Mariam Agyeman,New,Extension Board 6-way,Home  Essentials,1,135,5,128.25,Q32026,Cash
+TXN-106140,30/07/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Rechargeable Standing Fan,Phone & Accessories,1,1850,0,1850,Q32026,Mobile Money
+TXN-106142,30/07/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Microwave Oven 20L,Home Electronics,1,680,0,680,Q32026,Bank Transfer
+TXN-106144,30/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Kettle,Kitchen Appliances,1,1350,0,1350,Q32026,Mobile Money
+TXN-106147,30/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Extension Board 6-way,Kitchen Appliances,1,210,0,210,Q32026,Card
+TXN-106148,30/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Unknown,Home  Essentials,1,135,0,135,Q32026,Cash
+TXN-106150,31/07/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Card
+TXN-106153,31/07/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,DVD Player,Home Electronics,2,410,0,820,Q32026,Card
+TXN-106154,01/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q32026,Cash
+TXN-106156,01/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q32026,Mobile Money
+TXN-106157,01/08/2026,Tamale Central,Northern Region,Rita Kpodo,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106158,02/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,10,801,Q32026,Mobile Money
+TXN-106159,02/08/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Card
+TXN-106162,02/08/2026,Tamale Central,Northern Region,Rita Kpodo,New,Android Smartphone A15,Phone & Accessories,1,1850,10,1665,Q32026,Card
+TXN-106164,02/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Cash
+TXN-106165,03/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Bluetooth Speaker Mini,Home Electronics,2,320,5,608,Q32026,Mobile Money
+TXN-106168,04/08/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Mobile Money
+TXN-106169,04/08/2026,Cape Coast,Central Region,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-106171,04/08/2026,Tamale Central,Northern Region,,New,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q32026,Bank Transfer
+TXN-106174,04/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q32026,Mobile Money
+TXN-106177,04/08/2026,Tamale Central,Northern Region,Eunice Alhassan,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Mobile Money
+TXN-106180,04/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1377.5,Q32026,Cash
+TXN-106181,05/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Mobile Money
+TXN-106184,05/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Hair Clipper Set,Personal Care,1,260,0,260,Q32026,Bank Transfer
+TXN-106186,06/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,32-inch Smart TV,Home Electronics,2,2650,0,5300,Q32026,Mobile Money
+TXN-106187,06/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Cash
+TXN-106188,06/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Bank Transfer
+TXN-106191,06/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q32026,Mobile Money
+TXN-106193,06/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Mobile Money
+TXN-106196,06/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q32026,Mobile Money
+TXN-106197,07/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,80.75,Q32026,Mobile Money
+TXN-106200,07/08/2026,Cape Coast,Central Region,Mariam Agyeman,New,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q32026,Mobile Money
+TXN-106203,07/08/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q32026,Mobile Money
+TXN-106206,07/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Electric Kettle,Kitchen Appliances,2,210,10,378,Q32026,Cash
+TXN-106207,07/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Steam Iron,Personal Care,1,230,5,218.5,Q32026,Bank Transfer
+TXN-106208,08/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Kettle,Kitchen Appliances,1,210,5,199.5,Q32026,Mobile Money
+TXN-106209,08/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Cash
+TXN-106211,08/08/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q32026,Mobile Money
+TXN-106214,08/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,DVD Player,Home Electronics,1,410,5,389.5,Q32026,Cash
+TXN-106217,08/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Bluetooth Speaker Mini,Home Electronics,2,320,10,576,Q32026,Mobile Money
+TXN-106220,08/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rechargeable LED Lantern,Home Electronics,2,150,0,3000,Q32026,Mobile Money
+TXN-106223,08/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Hair Clipper Set,Personal Care,2,260,0,494,Q32026,Cash
+TXN-106225,09/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,2,150,0,300,Q32026,Card
+TXN-106228,09/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Steam Iron,Personal Care,1,230,0,230,Q32026,Mobile Money
+TXN-106231,09/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,5,245,0,1225,Q32026,Cash
+TXN-106233,09/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Cash
+TXN-106235,09/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Mobile Money
+TXN-106236,09/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Bank Transfer
+TXN-106239,09/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Bank Transfer
+TXN-106241,10/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Cash
+TXN-106243,10/08/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,
+TXN-106246,10/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Feature Phone Basic,Phone & Accessories,2,190,0,380,Q32026,Bank Transfer
+TXN-106249,10/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Card
+TXN-106252,11/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,85,Q32026,Mobile Money
+TXN-106253,11/08/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,
+TXN-106256,11/08/2026,Accra Mall,Greater Accra Region,,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Card
+TXN-106257,11/08/2026,Tamale Central,Northern Region,Rita Kpodo,New,Rechargeable LED Lantern,Home Electronics,5,150,0,750,Q32026,Mobile Money
+TXN-106259,11/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Electric Blender 1.5l,Home Electronics,1,320,0,320,Q32026,Cash
+TXN-106260,12/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable Standing Fan,Kitchen Appliances,1,560,0,560,Q32026,Mobile Money
+TXN-106261,12/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,DVD Player,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-106263,12/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Solar Power Bank 20000mAh,Home Electronics,1,,5,389.5,Q32026,Cash
+TXN-106266,12/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Solar Power Bank 20000mAh,Phone & Accessories,1,,0,245,Q32026,Mobile Money
+TXN-106268,12/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Unknown,Phone & Accessories,1,,0,245,Q32026,Cash
+TXN-106271,12/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Electric Kettle,Kitchen Appliances,1,410,0,210,Q32026,Mobile Money
+TXN-106272,13/08/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Surge Protector,Home  Essentials,1,245,10,157.5,Q32026,Mobile Money
+TXN-106274,13/08/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Phone Charger Fast 25W,Phone & Accessories,1,245,0,85,Q32026,Cash
+TXN-106276,13/08/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,32-inch Smart TV,Home Electronics,1,210,0,2650,Q32026,Mobile Money
+TXN-106277,13/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Steam Iron,Personal Care,1,175,0,230,Q32026,Mobile Money
+TXN-106278,13/08/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Microwave Oven 20L,Kitchen Appliances,1,85,0,1350,Q32026,Card
+TXN-106281,14/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,Mobile Money
+TXN-106284,14/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Electric Kettle,Kitchen Appliances,2,210,5,399,Q32026,Bank Transfer
+TXN-106287,15/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,Mobile Money
+TXN-106288,15/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106290,15/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Bluetooth Speaker Mini,Home Electronics,3,320,0,960,Q32026,Card
+TXN-106291,15/08/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q32026,Card
+TXN-106294,15/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,1,150,10,135,Q32026,Card
+TXN-106296,16/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,Bank Transfer
+TXN-106297,16/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,5,161.5,Q32026,Bank Transfer
+TXN-106298,16/08/2026,Tamale Central,Northern Region,Rita Kpodo,New,Solar Power Bank 20000mAh,Phone & Accessories,5,245,0,1225,Q32026,Cash
+TXN-106301,16/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q32026,Mobile Money
+TXN-106303,16/08/2026,Accra Mall,Greater Accra,Zainab Ankrah,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106305,16/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,
+TXN-106307,17/08/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q32026,Card
+TXN-106309,17/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,4,150,0,600,Q32026,Card
+TXN-106310,17/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Hair Clipper Set,Personal Care,3,260,0,780,Q32026,Cash
+TXN-106312,17/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Mobile Money
+TXN-106314,17/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,32-inch Smart TV,Home Electronics,1,2650,5,2517.5,Q32026,Mobile Money
+TXN-106317,18/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q32026,Mobile Money
+TXN-106318,18/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Card
+TXN-106319,18/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,10,504,Q32026,Cash
+TXN-106321,18/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Card
+TXN-106324,19/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Mosquito Net Double,Home  Essentials,4,120,0,480,Q32026,Card
+TXN-106338,19/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q32026,Mobile Money
+TXN-106325,19/08/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q32026,Mobile Money
+TXN-106327,19/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Hair Clipper Set,Personal Care,1,260,0,260,Q32026,Mobile Money
+TXN-106329,19/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,504,Q32026,Card
+TXN-106332,19/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Extension Board 6-way,Home  Essentials,3,135,10,364.5,Q32026,Mobile Money
+TXN-106335,19/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Surge Protector,Home  Essentials,2,175,0,350,Q32026,Mobile Money
+TXN-106339,19/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Mobile Money
+TXN-106341,19/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Steam Iron,Personal Care,2,230,0,460,Q32026,Bank Transfer
+TXN-106344,19/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Feature Phone Basic,Phone & Accessories,3,190,0,570,Q32026,Bank Transfer
+TXN-106347,19/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Cash
+TXN-106350,19/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Card
+TXN-106352,20/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Surge Protector,Home  Essentials,1,175,5,166.25,Q32026,Cash
+TXN-106355,20/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Mobile Money
+TXN-106356,20/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q32026,Mobile Money
+TXN-106359,20/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable LED Lantern,Home Electronics,1,150,10,135,Q32026,Mobile Money
+TXN-106362,20/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Mobile Money
+TXN-106363,20/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Mobile Money
+TXN-106365,20/08/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Extension Board 6-way,Home  Essentials,1,135,5,128.25,Q32026,Mobile Money
+TXN-106366,20/08/2026,Tamale Central,Northern Region,Rita Kpodo,Returning,Water Dispenser,Kitchen Appliances,1,1450,5,1377.5,Q32026,Mobile Money
+TXN-106368,21/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q32026,Mobile Money
+TXN-106371,21/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q32026,Cash
+TXN-106374,21/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q32026,Mobile Money
+TXN-106375,21/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Hair Clipper Set,Personal Care,1,260,0,260,Q32026,Mobile Money
+TXN-106377,21/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106378,21/08/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,Cash
+TXN-106381,21/08/2026,Tamale Central,Northern Region,Rita Kpodo,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-106383,22/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,5,245,0,1225,Q32026,Cash
+TXN-106384,22/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Surge Protector,Home  Essentials,3,175,5,498.75,Q32026,Card
+TXN-106385,22/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106386,22/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Solar Power Bank 20000mAH,Phone & Accessories,3,245,0,735,Q32026,Cash
+TXN-106388,22/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Unknown,Phone Charger Fast 25W,Phone & Accessories,1,85,10,76.5,Q32026,Cash
+TXN-106389,22/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Cash
+TXN-106392,22/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Mobile Money
+TXN-106395,22/08/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,DVD Player,Phone & Accessories,1,410,0,410,Q32026,Mobile Money
+TXN-106398,22/08/2026,Accra Mall,Greater Accra Region,,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-106399,22/08/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Feature Phone Basic,Kitchen Appliances,1,190,10,171,Q32026,Mobile Money
+TXN-106400,24/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q32026,Mobile Money
+TXN-106401,24/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Electric Kettle,Home  Essentials,1,210,5,199.5,Q32026,Card
+TXN-106403,25/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Extension Board 6-way,Home  Essentials,2,135,0,270,Q32026,Bank Transfer
+TXN-106406,25/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,2,135,0,270,Q32026,Mobile Money
+TXN-106409,25/08/2026,Takoradi Market Circle,Greater Accra Region,Yaa Darko,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Cash
+TXN-106412,25/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q32026,Cash
+TXN-106415,25/08/2026,Accra Mall,Central Region,Patience Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q32026,Mobile Money
+TXN-106416,26/08/2026,Cape Coast,Greater Accra Region,Mariam Agyeman,Returning,Electric Blender 1.5l,Phone & Accessories,1,85,0,85,Q32026,Bank Transfer
+TXN-106419,26/08/2026,Accra Mall,Northern Region Region,Zainab Ankrah,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Cash
+TXN-106421,26/08/2026,Tamale Central,Western Region,Rita Kpodo,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Mobile Money
+TXN-106423,27/08/2026,Takoradi Market Circle,,Yaa Darko,New,Feature Phone Basic,Phone & Accessories,2,190,0,380,Q32026,Cash
+TXN-106425,27/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Electric Kettle,Kitchen Appliances,1,210,0,210,Q32026,Mobile Money
+TXN-106428,27/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Mobile Money
+TXN-106429,27/08/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Cash
+TXN-106432,28/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Unknown,Kitchen Appliances,1,560,5,532,Q32026,Cash
+TXN-106434,28/08/2026,Accra Mall,Greater Accra Region,,New,Phone Charger Fast 25W,Phone & Accessories,2,85,10,153,Q32026,Mobile Money
+TXN-106437,28/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Unknown,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q32026,Mobile Money
+TXN-106438,28/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable LED Lantern,Home Electronics,2,150,5,285,Q32026,Card
+TXN-106440,28/08/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,3,150,0,450,Q32026,
+TXN-106443,29/08/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Extension Board 6-way,Home  Essentials,2,135,5,256.5,Q32026,Card
+TXN-106445,29/08/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Card
+TXN-106446,29/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Mobile Money
+TXN-106447,29/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Steam Iron,Personal Care,1,230,0,230,Q32026,Mobile Money
+TXN-106450,29/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q32026,Card
+TXN-106453,29/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,5,1282.5,Q32026,Cash
+TXN-106456,30/08/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,5,85,10,382.5,Q32026,Card
+TXN-106459,30/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-106461,30/08/2026,Tamale Central,Northern Region,Rita Kpodo,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q32026,Card
+TXN-106462,30/08/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Solar Power Bank 20000mAH,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-106463,31/08/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Bank Transfer
+TXN-106464,31/08/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,10,504,Q32026,Mobile Money
+TXN-106467,31/08/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Card
+TXN-106468,31/08/2026,Cape Coast,Central Region,Mariam Agyeman,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Bank Transfer
+TXN-106470,01/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q32026,Cash
+TXN-106473,01/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Hair Clipper Set,Personal Care,1,260,5,247,Q32026,Mobile Money
+TXN-106476,01/09/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,
+TXN-106477,01/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q32026,Cash
+TXN-106479,01/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,4,135,5,513,Q32026,Mobile Money
+TXN-106480,01/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Cash
+TXN-106481,02/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Mobile Money
+TXN-106484,02/09/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Card
+TXN-106485,02/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106488,02/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q32026,
+TXN-106491,02/09/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,32-inch Smart TV,Home Electronics,1,2650,5,2517.5,Q32026,Mobile Money
+TXN-106492,03/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Feature Phone Basic,Phone & Accessories,1,190,0,190,Q32026,Mobile Money
+TXN-106495,03/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Solar Power Bank 20000mAh,Phone & Accessories,4,245,0,980,Q32026,Cash
+TXN-106497,03/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q32026,
+TXN-106499,03/09/2026,Cape Coast,Central Region,Issah Nkrumah,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Card
+TXN-106500,03/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,2,495,0,990,Q32026,Cash
+TXN-106501,03/09/2026,Cape Coast,Central Region,Mariam Agyeman,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-106502,03/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q32026,Mobile Money
+TXN-106503,04/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Extension Board 6-way,Home  Essentials,1,135,5,128.25,Q32026,Mobile Money
+TXN-106504,04/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,5,232.75,Q32026,Card
+TXN-106505,04/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Extension Board 6-way,Home  Essentials,4,135,0,540,Q32026,Mobile Money
+TXN-106506,04/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Hair Clipper Set,Personal Care,1,260,0,260,Q32026,Card
+TXN-106509,05/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,10,441,Q32026,
+TXN-106510,05/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1450,Q32026,Cash
+TXN-106513,05/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable Standing Fan,Home Electronics,2,680,0,1360,Q32026,Cash
+TXN-106515,05/09/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Cash
+TXN-106517,06/09/2026,Cape Coast,Central Region,Issah Nkrumah,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Mobile Money
+TXN-106519,07/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,5,150,0,750,Q32026,Mobile Money
+TXN-106520,07/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Unknown,Extension Board 6-way,Home  Essentials,2,135,0,270,Q32026,Card
+TXN-106522,07/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q32026,Card
+TXN-106524,07/09/2026,Kumasi Adum,Ashanti Region,,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Card
+TXN-106526,08/09/2026,Accra Mall,Greater Accra Region,,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-106528,08/09/2026,Takoradi Market Circle,Western Region,,Returning,Electric Blender 1.5l,Kitchen Appliances,2,560,0,1064,Q32026,Cash
+TXN-106529,09/09/2026,Accra Mall,Greater Accra Region,,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Cash
+TXN-106530,09/09/2026,Cape Coast,Central Region,Godfred Dzeble,New,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,Cash
+TXN-106533,09/09/2026,Kumasi Adum,Ashanti Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,3,150,0,450,Q32026,Cash
+TXN-106536,09/09/2026,Tamale Central,Northern Region,Yaa Darko,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Mobile Money
+TXN-106538,09/09/2026,Kumasi Adum,Ashanti Region,Patience Bonsu,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Mobile Money
+TXN-106539,09/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q32026,Cash
+TXN-106541,09/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rechargeable LED Lantern,Home Electronics,1,150,5,142.5,Q32026,Cash
+TXN-106544,09/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Extension Board 6-way,Home  Essentials,1,135,0,121.5,Q32026,Bank Transfer
+TXN-106547,09/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Solar Power Bank 20000mAh,Phone & Accessories,4,245,5,931,Q32026,Mobile Money
+TXN-106548,10/09/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Cash
+TXN-106550,10/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Mosquito Net Double,Home  Essentials,1,120,0,120,Q32026,Cash
+TXN-106551,10/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,DVD Player,Home Electronics,1,410,5,389.5,Q32026,Mobile Money
+TXN-106552,11/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-106555,11/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Cash
+TXN-106557,12/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Water Dispenser,Kitchen Appliances,1,1450,0,1377.5,Q32026,Bank Transfer
+TXN-106560,12/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Android Smartphone A15,Phone & Accessories,1,1850,10,1665,Q32026,
+TXN-106562,13/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Phone Charger Fast 25W,Phone & Accessories,1,85,10,76.5,Q32026,Card
+TXN-106565,14/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Surge Protector,Home  Essentials,2,175,0,350,Q32026,Mobile Money
+TXN-106567,14/09/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Rice Cooker 1.8L,Kitchen Appliances,2,495,5,940.5,Q32026,Mobile Money
+TXN-106569,14/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Mobile Money
+TXN-106572,14/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Surge Protector,Home  Essentials,1,175,0,175,Q32026,Card
+TXN-106574,14/09/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,DVD Player,Home Electronics,1,410,0,410,Q32026,Card
+TXN-106575,14/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-106578,14/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable Standing Fan,Home Electronics,2,680,0,1292,Q32026,Mobile Money
+TXN-106579,14/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Electric Kettle,Kitchen Appliances,2,210,0,420,Q32026,Cash
+TXN-106582,14/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Cash
+TXN-106583,14/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Card
+TXN-106586,15/09/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-106587,15/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Hair Clipper Set,Personal Care,2,260,0,520,Q32026,Card
+TXN-106590,15/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Mobile Money
+TXN-106593,15/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,Unknown,Electric Kettle,Kitchen Appliances,1,210,0,210,Q32026,Mobile Money
+TXN-106595,16/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Cash
+TXN-106598,16/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-106599,17/09/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-106602,17/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106605,17/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,Phone Charger Fast 25W,Phone & Accessories,1,85,5,80.75,Q32026,Mobile Money
+TXN-106606,17/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,3,85,0,255,Q32026,Cash
+TXN-106607,18/09/2026,Tamale Central,Northern Region Region,Eunice Alhassan,New,Steam Iron,Personal Care,4,230,0,920,Q32026,Cash
+TXN-106609,18/09/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Cash
+TXN-106612,18/09/2026,Cape Coast,Central Region,Issah Nkrumah,New,Extension Board 6-way,Home  Essentials,1,135,5,128.25,Q32026,Cash
+TXN-106614,18/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q32026,Card
+TXN-106615,19/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,2,245,0,490,Q32026,Cash
+TXN-106617,19/09/2026,Tamale Central,Northern Region,Rita Kpodo,New,Hair Clipper Set,Personal Care,1,260,0,260,Q32026,Mobile Money
+TXN-106620,19/09/2026,Tamale Central,Northern Region,Eunice Alhassan,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Card
+TXN-106622,19/09/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q32026,Mobile Money
+TXN-106624,19/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Cash
+TXN-106627,19/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,
+TXN-106629,19/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable LED Lantern,Home Electronics,4,150,0,57,Q32026,Mobile Money
+TXN-106630,20/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q32026,Cash
+TXN-106633,21/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Cash
+TXN-106635,21/09/2026,Takoradi Market Circle,Western Region,,Returning,Microwave Oven 20L,Kitchen Appliances,1,1350,0,1350,Q32026,Mobile Money
+TXN-106637,21/09/2026,Cape Coast,Central Region,Issah Nkrumah,Returning,Android Smartphone A15,Phone & Accessories,1,1850,0,1850,Q32026,Mobile Money
+TXN-106638,21/09/2026,Cape Coast,Central Region,Mariam Agyeman,New,32-inch Smart TV,Home Electronics,1,2650,0,2650,Q32026,Mobile Money
+TXN-106640,22/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Rechargeable Standing Fan,Home Electronics,2,680,5,1292,Q32026,Cash
+TXN-106641,22/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q32026,Cash
+TXN-106642,22/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,0,560,Q32026,Mobile Money
+TXN-106645,22/09/2026,Cape Coast,Central Region,Mariam Agyeman,New,Mosquito Net Double,Home  Essentials,3,120,0,360,Q32026,Mobile Money
+TXN-106648,22/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Electric Kettle,Kitchen Appliances,5,210,0,1050,Q32026,Card
+TXN-106651,22/09/2026,Tamale Central,Northern Region,Rita Kpodo,New,Rechargeable Standing Fan,Home Electronics,2,680,0,1360,Q32026,Cash
+TXN-106653,22/09/2026,Cape Coast,Central Region,Issah Nkrumah,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Card
+TXN-106656,23/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,5,845.5,Q32026,Mobile Money
+TXN-106659,23/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Bluetooth Speaker Mini,Home Electronics,1,320,0,320,Q32026,Cash
+TXN-106660,24/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Mosquito Net Double,Home  Essentials,2,120,0,240,Q32026,Cash
+TXN-106662,24/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,5,470.25,Q32026,Cash
+TXN-106664,24/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Cash
+TXN-106666,24/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Card
+TXN-106667,24/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,New,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Mobile Money
+TXN-106668,24/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Extension Board 6-way,Home  Essentials,1,135,0,135,Q32026,Mobile Money
+TXN-106671,24/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Mobile Money
+TXN-106673,25/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-106676,25/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Surge Protector,Home  Essentials,3,175,5,498.75,Q32026,Cash
+TXN-106679,25/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Bank Transfer
+TXN-106682,26/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Electric Kettle,Kitchen Appliances,2,210,0,420,Q32026,Mobile Money
+TXN-106684,26/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Mobile Money
+TXN-106686,26/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Mobile Money
+TXN-106687,26/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q32026,Mobile Money
+TXN-106689,26/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Phone Charger Fast 25W,Phone & Accessories,2,85,0,170,Q32026,Cash
+TXN-106691,27/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Surge Protector,Home  Essentials,1,175,5,166.25,Q32026,Mobile Money
+TXN-106692,27/09/2026,Cape Coast,Central Region,Mariam Agyeman,Returning,Rechargeable Standing Fan,Home Electronics,1,680,5,646,Q32026,Mobile Money
+TXN-106695,28/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,10,504,Q32026,Mobile Money
+TXN-106697,28/09/2026,Kumasi Adum,Ashanti Region,Alhassan Bonsu,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Cash
+TXN-106698,29/09/2026,Cape Coast,Central Region,Mariam Agyeman,New,Mosquito Net Double,Home  Essentials,1,120,5,114,Q32026,Cash
+TXN-106700,29/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,New,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
+TXN-106701,29/09/2026,Cape Coast,Central Region,Issah Nkrumah,New,Steam Iron,Personal Care,1,230,0,218.5,Q32026,Mobile Money
+TXN-106704,29/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Gas Cooker 2-burner,Kitchen Appliances,1,890,0,890,Q32026,Cash
+TXN-106707,29/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,Returning,Mosquito Net Double,Home  Essentials,2,120,0,240,Q32026,Mobile Money
+TXN-106708,29/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,Returning,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-106710,29/09/2026,Tamale Central,Northern Region,Eunice Alhassan,New,Phone Charger Fast 25W,Phone & Accessories,1,85,0,85,Q32026,Mobile Money
+TXN-106713,29/09/2026,Takoradi Market Circle,Western Region,Kojo Acheampong,Returning,Mosquito Net Double,Home  Essentials,2,120,5,228,Q32026,Cash
+TXN-106714,29/09/2026,Cape Coast,Central Region,Issah Nkrumah,New,Bluetooth Speaker Mini,Home Electronics,2,320,0,640,Q32026,Card
+TXN-106717,29/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Electric Blender 1.5l,Kitchen Appliances,1,560,5,532,Q32026,Card
+TXN-106718,29/09/2026,Accra Mall,Greater Accra Region,Patience Bonsu,New,Electric Kettle,Kitchen Appliances,1,210,0,210,Q32026,Mobile Money
+TXN-106720,30/09/2026,Accra Mall,Greater Accra Region,Zainab Ankrah,New,Rechargeable LED Lantern,Home Electronics,1,150,0,150,Q32026,Card
+TXN-106721,30/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rice Cooker 1.8L,Kitchen Appliances,1,495,0,495,Q32026,Cash
+TXN-106723,30/09/2026,Takoradi Market Circle,Western Region,Yaa Darko,Returning,Android Smartphone A15,Phone & Accessories,1,1850,5,1757.5,Q32026,Mobile Money
+TXN-106726,30/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Rechargeable Standing Fan,Home Electronics,1,680,0,680,Q32026,Bank Transfer
+TXN-106729,30/09/2026,Kumasi Adum,Ashanti Region,Godfred Dzeble,Returning,Solar Power Bank 20000mAh,Phone & Accessories,1,245,0,245,Q32026,Mobile Money
